@@ -351,7 +351,10 @@
         const msg =`Hello Shifara Health, I would like a free treatment plan in ${C ? C.name : 'India'}.`
             + (T ? ` Treatment: ${T.chip}.` : '')
             + (d ? ` Doctor: ${d.name}, ${d.hosp}.` : '')
-            + ' I can share my medical reports.';
+            + ' I can share my medical reports.'
+            /* same as the cancer page: the message carries the page's own
+               address (clean, without gclid/utm query params) */
+            + '\n' + location.origin + location.pathname;
         a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
     }, true);
 
@@ -396,7 +399,11 @@
                 : String(treatmentEl.value || '').trim();
         }
 
+        /* Mobile mirrors the cancer page's proven format: "+<digits>" with
+           every space/dash/bracket stripped, e.g. "+8801712345678". */
         const phone = fieldValue(f, '[name="phone"]');
+        const digits = phone.replace(/\D/g, '');
+        const mobile = digits ? (phone.charAt(0) === '+' ? '+' : '') + digits : phone;
         const source = fieldValue(f, '[name="formSource"]');
         const message = fieldValue(f, '[name="message"]');
         const d = DOC[state.dr], C = CITY[state.city];
@@ -413,7 +420,7 @@
         return {
             Apikey: CONFIG.crmApiKey,
             Name: fieldValue(f, '[name="fullName"]'),
-            Mobile: phone.replace(/\s+/g, ''),
+            Mobile: mobile,
             Email: fieldValue(f, '[name="email"]'),
             Description: description,
             Reference: 'Shifara Health - ' + (source || 'Website'),
@@ -456,12 +463,22 @@
             })
             .then(data => {
                 clearTimeout(timer);
-                onDone(Boolean(data && data.Error === false));
+                const ok = Boolean(data && data.Error === false);
+                /* surface a rejection even when Formester still saves the
+                   lead (the success panel would otherwise hide it) */
+                if (!ok) crmError(data && data.Message ? String(data.Message).slice(0, 200) : 'rejected');
+                onDone(ok);
             })
-            .catch(() => {
+            .catch(err => {
                 clearTimeout(timer);
+                crmError(err && err.name === 'AbortError' ? 'timeout' : 'network/CORS');
                 onDone(false);
             });
+    }
+
+    function crmError(reason) {
+        track('crm_error', { reason });
+        if (window.console && console.warn) console.warn('VS CRM lead sync failed:', reason);
     }
 
     /* Post the form to Formester through a hidden iframe.
