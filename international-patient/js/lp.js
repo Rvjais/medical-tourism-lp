@@ -57,7 +57,7 @@
     const OTHER = 'Other / Not sure';
 
     // logo file (img/logo/<key>.webp) -> short name used in headlines
-    const HOSP = { apollo: 'Apollo', medanta: 'Medanta', fortis: 'Fortis', max: 'Max', 'blk-max': 'BLK-Max', manipal: 'Manipal', artemis: 'Artemis', gleneagles: 'Gleneagles', 'nanavati-max': 'Nanavati Max', marengo: 'Marengo Asia', hcg: 'HCG', rela: 'Rela', wockhardt: 'Wockhardt', kims: 'KIMS', care: 'CARE' };
+    const HOSP = { apollo: 'Apollo', medanta: 'Medanta', fortis: 'Fortis', max: 'Max', 'blk-max': 'BLK-Max', manipal: 'Manipal', artemis: 'Artemis', gleneagles: 'Gleneagles', 'nanavati-max': 'Nanavati Max', marengo: 'Marengo Asia', hcg: 'HCG', rela: 'Rela', wockhardt: 'Wockhardt', kims: 'KIMS', care: 'CARE', 'ck-birla': 'CK Birla' };
     const PLACE = { delhi: 'New Delhi', gurgaon: 'Gurugram', mumbai: 'Mumbai' };
 
     // Senior specialists (from assets/data/catalog.js). [id, name, title, treatment, hospital, logo, city, years]
@@ -105,7 +105,8 @@
             list: [['medanta', 'Medanta – The Medicity', 'Sector 38, Gurugram'], ['apollo', 'Indraprastha Apollo Hospitals', 'Jasola Vihar, New Delhi'],
             ['fortis', 'Fortis Memorial Research Institute', 'Sector 44, Gurugram'], ['max', 'Max Super Speciality Hospital', 'Saket, New Delhi'],
             ['blk-max', 'BLK-Max Super Speciality Hospital', 'Rajinder Nagar, New Delhi'], ['artemis', 'Artemis Hospital', 'Sector 51, Gurugram'],
-            ['manipal', 'Manipal Hospital', 'Palam Vihar, Gurugram'], ['marengo', 'Marengo Asia Hospital', 'Sector 56, Gurugram']],
+            ['manipal', 'Manipal Hospital', 'Palam Vihar, Gurugram'], ['marengo', 'Marengo Asia Hospital', 'Sector 56, Gurugram'],
+            ['ck-birla', 'CK Birla Hospital', 'Sector 51, Gurugram']],
         },
         mumbai: {
             name: 'Mumbai', match: ['mumbai'], hospitals: 13, doctors: 40, alias: 'bombay navi-mumbai',
@@ -173,6 +174,8 @@
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const icon = id => `<svg class="i"><use href="#i-${id}" /></svg>`;
     const placeOf = d => PLACE[d.city] || '';
+    /* hospital logo path — most are .webp, a few only exist as .png */
+    const logoSrc = k => 'img/logo/' + k + (k === 'ck-birla' ? '.png' : '.webp');
 
     function resolve(v, map) {
         if (!v) return '';
@@ -695,7 +698,7 @@
     const drCard = d => `<article class="dr">
         <div class="dr-ph"><img src="img/dr/${d.id}.webp" alt="${esc(d.name)}" width="320" height="320" loading="lazy"><span class="dr-exp">${d.exp} yrs<span class="x"> experience</span></span></div>
         <div class="dr-bd"><h3>${esc(d.name)}</h3><p class="dr-ti">${esc(d.title)}</p>
-        <div class="dr-hs"><img src="img/logo/${d.logo}.webp" alt="" loading="lazy" height="26"><span><b>${esc(d.hosp)}</b>${esc(placeOf(d))}</span></div>
+        <div class="dr-hs"><img src="${logoSrc(d.logo)}" alt="" loading="lazy" height="26"><span><b>${esc(d.hosp)}</b>${esc(placeOf(d))}</span></div>
         <a href="https://wa.me/${CONFIG.whatsapp}" class="btn btn-wa" target="_blank" rel="noopener" data-wa data-dr="${d.id}" data-track="whatsapp_click">${icon('wa')} Chat on WhatsApp</a></div></article>`;
 
     function renderDoctors() {
@@ -736,7 +739,7 @@
             ${docs.length ? `<div class="city-docs"><div class="stack-ph">${docs.slice(0, 5).map(d => `<img src="img/dr/${d.id}.webp" alt="" width="44" height="44" loading="lazy">`).join('')}</div><span>${docs.length} of the senior specialists above practise here</span></div>` : ''}
             <a href="#quote" class="btn btn-coral" data-cta data-city="${city}">Get quotes from ${esc(C.name)} hospitals ${icon('arrow')}</a>
         </div>
-        <ul class="city-list">${C.list.map(([lg, name, area, mono]) => `<li class="city-h">${lg ? `<span class="lg"><img src="img/logo/${lg}.webp" alt="" loading="lazy"></span>` : `<span class="mono" aria-hidden="true">${esc(mono || '')}</span>`}<div><b>${esc(name)}</b><small>${esc(area)}</small></div></li>`).join('')}</ul>`;
+        <ul class="city-list">${C.list.map(([lg, name, area, mono]) => `<li class="city-h">${lg ? `<span class="lg"><img src="${logoSrc(lg)}" alt="" loading="lazy"></span>` : `<span class="mono" aria-hidden="true">${esc(mono || '')}</span>`}<div><b>${esc(name)}</b><small>${esc(area)}</small></div></li>`).join('')}</ul>`;
         $$('.tab', cTabs).forEach(t => t.setAttribute('aria-selected', String(t.dataset.c === city)));
     }
     cTabs.addEventListener('click', e => {
