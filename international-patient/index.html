@@ -1,1757 +1,455 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
+    <meta charset="utf-8">
 
-  <!-- Google Tag Manager -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TSCMNPLR"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TSCMNPLR"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
 
-  <!-- ============================================================
-       SEO — International Patients / Medical Tourism landing page
-  ============================================================= -->
-  <title>Medical Treatment in India | Shifara Health</title>
-  <meta name="description" content="Get JCI/NABH-accredited treatment in India at 60–80% lower cost. Shifara handles hospitals, visas, travel and recovery. Free consultation.">
-  <meta name="robots" content="index, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Treatment in India with Senior Specialists at Apollo, Fortis &amp; Max | Shifara Health</title>
+    <meta name="description"
+        content="Get a free treatment plan and written cost estimate from senior specialists at Apollo, Fortis, Max, Medanta and Artemis. Medical visa letter, airport pickup and interpreters arranged.">
+    <meta name="robots" content="index, follow">
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Medical Treatment in India | Shifara Health">
-  <meta property="og:description" content="Get JCI/NABH-accredited treatment in India at 60–80% lower cost. Shifara handles hospitals, visas, travel and recovery. Free consultation.">
-  <meta property="og:image" content="assets/images/hero-bg.jpg">
-  <meta property="og:url" content="https://lp.shifarahealth.com/international-patient/">
-  <link rel="canonical" href="https://lp.shifarahealth.com/international-patient/">
-  <meta name="theme-color" content="#102949">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Treatment in India with Senior Specialists at Apollo, Fortis &amp; Max | Shifara Health">
+    <meta property="og:description" content="Get a free treatment plan and written cost estimate from senior specialists at Apollo, Fortis, Max, Medanta and Artemis. Medical visa letter, airport pickup and interpreters arranged.">
+    <meta property="og:image" content="assets/images/hero-bg.jpg">
+    <meta property="og:url" content="https://lp.shifarahealth.com/international-patient/">
+    <link rel="canonical" href="https://lp.shifarahealth.com/international-patient/">
+    <meta name="theme-color" content="#102949">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
 
-  <!-- Fonts (self-hosted — no external requests) -->
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/plus-jakarta-sans.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter.woff2" crossorigin>
-  <link rel="stylesheet" href="css/fonts.css">
+    <!-- Fonts (self-hosted — no external requests) -->
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/plus-jakarta-sans.woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
 
-  <!-- Hero banner: load the image immediately -->
-  <link rel="preload" as="image" href="assets/images/hero-bg.jpg" fetchpriority="high">
+    <link rel="stylesheet" href="css/lp.css?v=20261208">
+    <script>document.documentElement.classList.add('js')</script>
 
-  <!-- Styles — bump ?v= on every CSS/JS change: the server caches CSS for 7 days -->
-  <link rel="stylesheet" href="css/style.css?v=20261114b">
-
-  <!-- No-JS fallbacks: keep reveal content visible, show a form note -->
-  <noscript>
-    <style>
-      .reveal { opacity: 1 !important; transform: none !important; }
-      .noscript-only { display: block !important; }
-      .plan-step { display: block !important; }
-      .plan-actions, .plan-progress, .plan-flag, .plan-error { display: none !important; }
-    </style>
-  </noscript>
-
-  <!--
-    FAQ structured data. Keep the JSON-LD answers in sync with the
-    visible FAQ accordion below.
-  -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type": "Question","name": "Why should I consider India for medical treatment?","acceptedAnswer": {"@type": "Answer","text": "India offers a range of medical treatment options across multiple specialities, including cardiac care, oncology, orthopaedics, organ transplantation and fertility treatment. International patients can explore hospitals, specialist consultations and treatment estimates based on their medical requirements."}},
-      {"@type": "Question","name": "How can I find the right hospital for medical treatment in India?","acceptedAnswer": {"@type": "Answer","text": "Finding the right hospital depends on your medical condition, treatment requirements, doctor availability and budget. Shifara Health helps international patients explore suitable hospitals, connect with relevant specialists and coordinate medical consultations in India."}},
-      {"@type": "Question","name": "How can international patients consult doctors in India before travelling?","acceptedAnswer": {"@type": "Answer","text": "International patients can share their medical reports, diagnostic results and treatment history for an initial review. Based on doctor availability, Shifara Health helps coordinate online medical consultations and treatment discussions before travel."}},
-      {"@type": "Question","name": "What is the cost of medical treatment in India for international patients?","acceptedAnswer": {"@type": "Answer","text": "The cost of medical treatment in India varies depending on the procedure, hospital, specialist, medical condition and length of stay. Patients can request personalised treatment estimates after sharing their medical reports and requirements."}},
-      {"@type": "Question","name": "Is medical treatment in India more affordable than in other countries?","acceptedAnswer": {"@type": "Answer","text": "Treatment costs in India may be lower than in several other countries, depending on the procedure and hospital. International patients can compare treatment estimates, understand what is included and review available medical care options before making a decision."}},
-      {"@type": "Question","name": "Can I get a treatment cost estimate before travelling to India?","acceptedAnswer": {"@type": "Answer","text": "Yes. You can share your medical reports, diagnosis and treatment history to request an indicative treatment estimate. The final cost is subject to specialist evaluation, hospital assessment and the treatment plan."}},
-      {"@type": "Question","name": "Do international patients need a medical visa to travel to India?","acceptedAnswer": {"@type": "Answer","text": "Foreign nationals travelling to India for medical treatment may be eligible for an Indian e-Medical Visa or another applicable visa category, subject to nationality and government requirements. Patients should check the latest eligibility criteria before applying."}},
-      {"@type": "Question","name": "Does Shifara Health assist with medical visa applications?","acceptedAnswer": {"@type": "Answer","text": "Shifara Health can guide international patients through the medical travel process, including information about medical visa requirements, hospital documentation and travel coordination. Visa approval remains subject to the relevant Indian authorities."}},
-      {"@type": "Question","name": "Can Shifara Health help arrange accommodation and airport transfers?","acceptedAnswer": {"@type": "Answer","text": "Shifara Health can assist patients in coordinating travel-related requirements, including accommodation guidance, airport transfers and hospital visits, depending on the services available at the selected location."}},
-      {"@type": "Question","name": "How do I choose the right cancer specialist or oncologist in India?","acceptedAnswer": {"@type": "Answer","text": "Choosing an oncologist depends on the type of cancer, stage, recommended treatment and specialist experience. Shifara Health helps patients explore relevant oncology specialists and coordinate consultations based on their medical reports."}},
-      {"@type": "Question","name": "Can I get a second medical opinion from an Indian specialist?","acceptedAnswer": {"@type": "Answer","text": "Yes. International patients can share their existing diagnosis, investigation reports and treatment recommendations to request a second medical opinion, subject to specialist availability and review."}},
-      {"@type": "Question","name": "How long should I stay in India for medical treatment?","acceptedAnswer": {"@type": "Answer","text": "The required stay depends on the procedure, recovery period, follow-up appointments and individual medical condition. The treating hospital can provide an estimated duration after reviewing the treatment plan."}},
-      {"@type": "Question","name": "Can I bring a family member or attendant for medical treatment in India?","acceptedAnswer": {"@type": "Answer","text": "Yes. International patients may travel with eligible attendants, subject to applicable visa requirements. The number of attendants and visa category should be confirmed before travel."}},
-      {"@type": "Question","name": "How do I start my medical treatment journey with Shifara Health?","acceptedAnswer": {"@type": "Answer","text": "You can begin by submitting your medical reports and treatment requirements through the enquiry form. The team can help coordinate an initial review, connect you with relevant hospitals and specialists, and guide you through the next steps."}},
-      {"@type": "Question","name": "Does Shifara Health provide assistance after treatment?","acceptedAnswer": {"@type": "Answer","text": "Shifara Health can help coordinate post-treatment follow-ups with the selected hospital and provide guidance regarding medical records, recovery instructions and further consultations, depending on the services arranged."}}
-    ]
-  }
-  </script>
+    <!--
+      FAQ structured data. Keep the JSON-LD answers in sync with the
+      visible FAQ accordion below.
+    -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question","name": "Can I choose a specific doctor?","acceptedAnswer": {"@type": "Answer","text": "Yes. Name the doctor in your request, or tap Chat on WhatsApp on any profile above. We share your reports with that doctor's hospital and ask for their opinion and a written estimate. Appointment and surgery dates are confirmed by the hospital."}},
+        {"@type": "Question","name": "How much does Shifara Health charge?","acceptedAnswer": {"@type": "Answer","text": "Nothing. You pay the hospital directly for your treatment. The treatment plan, cost estimates, visa letter, airport pickup and case manager support cost you nothing extra."}},
+        {"@type": "Question","name": "How quickly will I get a treatment plan?","acceptedAnswer": {"@type": "Answer","text": "A case manager contacts you within 24 hours. Once we have your reports, you usually receive doctor opinions and written cost estimates from up to 3 hospitals within 48 hours."}},
+        {"@type": "Question","name": "Which reports should I send?","acceptedAnswer": {"@type": "Answer","text": "Recent scans (MRI, CT, X-ray, echo), blood tests, biopsy or pathology reports, discharge summaries and current prescriptions. Photos of the reports on WhatsApp are fine."}},
+        {"@type": "Question","name": "How do I get a medical visa for India?","acceptedAnswer": {"@type": "Answer","text": "Patients from most countries can apply for India's e-Medical Visa online. Once you choose a hospital, we arrange the hospital invitation letter and guide you through the application."}},
+        {"@type": "Question","name": "Which city should I choose?","acceptedAnswer": {"@type": "Answer","text": "It depends on your treatment, the doctor you want, your budget and flight connections from your country. Tell us your preference, or we suggest the best fit and show you options side by side."}},
+        {"@type": "Question","name": "Is my medical information safe?","acceptedAnswer": {"@type": "Answer","text": "Yes. Your reports are used only to prepare your treatment plan and are shared only with the hospitals and doctors you approve. You can withdraw consent or ask us to delete your data at any time."}}
+      ]
+    }
+    </script>
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <!-- ============================================================
-       SVG ICON SPRITE  (stroke-based, inherits currentColor)
-  ============================================================= -->
-  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
-    <defs>
-      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-      <symbol id="i-chevl" viewBox="0 0 24 24"><path d="m14 18-6-6 6-6"/></symbol>
-      <symbol id="i-chevr" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
-      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 4v16"/><path d="M15 4v16"/></symbol>
-      <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8z"/></symbol>
-      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
-      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a9.9 9.9 0 0 0-8.53 14.97L2 22.5l5.68-1.43A9.9 9.9 0 0 0 12 21.8h.01A9.9 9.9 0 0 0 12 2Zm5.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.62.7.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35Z"/></symbol>
-      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V5l8-3 8 3z"/><path d="m9 11.5 2 2 4-4"/></symbol>
-      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
-      <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
-      <symbol id="i-bed" viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></symbol>
-      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 13H9.24l2 3.6 4-7.2 2.52 3.6h2.02"/></symbol>
-      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-      <symbol id="i-hospital" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 7v10"/><path d="M7 12h10"/></symbol>
-      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"/></symbol>
-      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
-      <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4V8"/></symbol>
-      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
-      <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5a9 9 0 0 1 18 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
-      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
-      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol>
-      <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
-      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
-      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
-      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
-      <symbol id="i-map" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
-      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
-      <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
-    </defs>
-  </svg>
+    <!-- Icons -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" /></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" /></symbol>
+        <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 000-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.2 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z" /></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z M8.5 12l2.5 2.5 4.5-5" /></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></g></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z" /><circle cx="12" cy="9.5" r="2.5" /></g></symbol>
+        <symbol id="i-plane" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M10.5 13.5L3 11l1.5-1.5 8 1 4.5-4.5c1-1 2.6-1.4 3.2-.7.7.6.3 2.2-.7 3.2L15 13l1 8-1.5 1.5-2.5-7.5-3 3V20l-1.5 1.5-1-3.5-3.5-1L4.5 15.5H6l3-3" /></symbol>
+        <symbol id="i-doc" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6M9 16h6" /></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4" /><path d="M4 21c1-4.4 4-6.5 8-6.5s7 2.1 8 6.5" /></g></symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4V5z M8 9.5h8M8 12.5h5" /></symbol>
+        <symbol id="i-home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1v-9z" /></symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" /></g></symbol>
+        <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2" /><path d="M15.5 10.5L21.5 7v10l-6-3.5z" /></g></symbol>
+        <symbol id="i-sim" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z" /><rect x="9.5" y="11" width="6" height="6" rx="1" /></g></symbol>
+        <symbol id="i-match" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5M8 11l2 2 4-4" /></g></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="4.5" y="10.5" width="15" height="10" rx="2" /><path d="M8 10.5V7.5a4 4 0 018 0v3" /></g></symbol>
+        <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6" /></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M7 7l10 10M17 7L7 17" /></symbol>
+    </svg>
 
-  <!-- ============================================================
-       HEADER — logo, phone, one CTA
-       Contact values are injected from js/script.js CONFIG.
-  ============================================================= -->
-  <header class="site-header" id="siteHeader">
-    <!-- Utility top bar -->
-    <div class="topbar">
-      <div class="container topbar-inner">
-        <div class="topbar-contact">
-          <a data-contact="mailLink" href="#" data-event="email_click">
-            <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>
-            <span data-contact="mailText">mail@shifarahealth.com</span>
-          </a>
+    <!-- ================= HEADER ================= -->
+    <header class="hd" id="hd">
+        <div class="wrap hd-in">
+            <a href="#top" class="hd-logo" aria-label="Shifara Health"><img src="img/shifara-logo.webp" alt="Shifara Health" width="151" height="96"></a>
+            <p class="hd-note"><svg class="i"><use href="#i-clock" /></svg> Free plan · Reply within 24 hrs</p>
+            <div class="hd-act">
+                <a href="tel:+919971316164" class="hd-call" data-track="call_click"><svg class="i"><use href="#i-phone" /></svg><span>+91 99713 16164</span></a>
+                <a href="https://wa.me/919971316164" class="btn btn-wa btn-sm" target="_blank" rel="noopener" data-wa data-track="whatsapp_click"><svg class="i"><use href="#i-wa" /></svg><span class="hide-xs">WhatsApp</span></a>
+                <a href="#quote" class="btn btn-coral btn-sm hide-sm" data-cta>Free quote</a>
+            </div>
         </div>
-        <p class="topbar-note"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg> Free medical opinion · 24/7 patient support</p>
-      </div>
-    </div>
+    </header>
 
-    <!-- Main navbar: on-page anchors only -->
-    <nav class="navbar" aria-label="Page navigation">
-      <div class="container navbar-inner">
-        <a class="logo" href="#top" aria-label="Shifara Health – home">
-          <img class="logo-img" src="assets/images/shifara-logo.png" alt="Shifara Health" width="378" height="240">
-        </a>
+    <main id="top">
 
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#procedures">Treatments</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#hospitals">Hospitals</a></li>
-          <li><a href="#doctors">Doctors</a></li>
-          <li><a href="#journey">Journey</a></li>
-          <li><a href="#faqs">FAQ</a></li>
-        </ul>
+        <!-- ================= HERO ================= -->
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-copy">
+                    <p class="pill" id="lpPill"><svg class="i"><use href="#i-shield" /></svg> For international patients · JCI &amp; NABH accredited hospitals</p>
+                    <h1 id="lpH1"><span class="h1-top">Treatment in <em>India</em></span> <span class="h1-bot">with senior specialists at Apollo, Fortis, Max &amp; Artemis</span></h1>
+                    <p class="lead" id="lpLead">Send your medical reports. A case manager replies within 24 hours, and within 48 hours you receive doctor opinions and written cost estimates from up to 3 accredited hospitals. Free, with no obligation.</p>
+                    <ul class="ticks">
+                        <li><svg class="i"><use href="#i-check" /></svg> Free treatment plan &amp; written cost estimate</li>
+                        <li><svg class="i"><use href="#i-check" /></svg> Medical visa letter, airport pickup &amp; stay</li>
+                        <li><svg class="i"><use href="#i-check" /></svg> Interpreters for Arabic, French &amp; Bengali</li>
+                    </ul>
+                    <div class="stack">
+                        <div class="stack-ph" aria-hidden="true">
+                            <img src="img/dr/dr-pradeep-chowbey.webp" alt="" width="56" height="56">
+                            <img src="img/dr/dr-t-s-kler.webp" alt="" width="56" height="56">
+                            <img src="img/dr/dr-vinod-raina.webp" alt="" width="56" height="56">
+                            <img src="img/dr/dr-subhash-gupta.webp" alt="" width="56" height="56">
+                            <img src="img/dr/dr-rana-patir.webp" alt="" width="56" height="56">
+                        </div>
+                        <p><b><span data-count-doctors>28</span> senior specialists you can request</b><span>Chairmen, heads of department &amp; directors</span></p>
+                    </div>
+                </div>
 
-        <div class="nav-actions">
-          <a class="btn btn-primary btn-header" href="#lead-form" data-event="form_intent">Get Free Consultation</a>
-          <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navDrawer" aria-label="Open menu">
-            <span></span><span></span><span></span>
-          </button>
+                <!-- Lead form -->
+                <div class="hero-form">
+                    <div class="qf" id="quote">
+                        <div class="qf-top">
+                            <span class="qf-badge"><svg class="i"><use href="#i-lock" /></svg> 100% free · Confidential</span>
+                            <span class="qf-step" id="qfStepLbl">Step 1 of 2</span>
+                        </div>
+                        <h2 class="qf-title">Free Treatment Plan &amp; Cost Estimate</h2>
+                        <div class="qf-bar" aria-hidden="true"><i id="qfBar"></i></div>
+
+                        <!-- Leads are sent to Formester (CONFIG.formesterEndpoint) through a
+                             hidden iframe AND to VS CRM (CONFIG.crmEndpoint) via fetch — see
+                             js/lp.js. The action/method keep the no-JS fallback working
+                             (that path posts to Formester only). -->
+                        <form id="lpForm" class="lead-form" data-form="International Patients - hero" data-success="quoteSuccess" accept-charset="UTF-8"
+                            action="https://app.formester.com/forms/4RkE3znWs/submissions" method="POST" enctype="multipart/form-data">
+                            <input type="hidden" name="formSource" value="International Patients landing page – hero">
+                            <input type="hidden" name="treatment" value="">
+
+                            <div class="qf-pane on" data-step="1">
+                                <p class="qf-q">What treatment do you need?</p>
+                                <div class="chips" id="qfChips"></div>
+                                <p class="qf-hint">Pick one to continue. You can add details next.</p>
+                            </div>
+
+                            <div class="qf-pane" data-step="2">
+                                <div class="qf-ctx" id="qfCtx"></div>
+                                <div class="fgrid">
+                                    <label class="fld"><span>Your country</span>
+                                        <select name="country" required data-country>
+                                            <option value="">Select country</option>
+                                        </select>
+                                    </label>
+                                    <label class="fld"><span>WhatsApp / phone</span>
+                                        <input name="phone" type="tel" required autocomplete="tel" placeholder="With country code">
+                                    </label>
+                                    <label class="fld"><span>Full name</span>
+                                        <input name="fullName" required autocomplete="name" placeholder="Patient or your name">
+                                    </label>
+                                    <label class="fld"><span>Email <em>(optional)</em></span>
+                                        <input name="email" type="email" autocomplete="email" placeholder="you@email.com">
+                                    </label>
+                                    <label class="fld full"><span>Condition or doctor's advice <em>(optional)</em></span>
+                                        <textarea name="message" rows="2" placeholder="e.g. Doctor advised bypass surgery, 3 blocked arteries"></textarea>
+                                    </label>
+                                </div>
+                                <label class="consent">
+                                    <input type="checkbox" name="consent" value="Yes" required>
+                                    <span>I consent to Shifara Health using my details and health information to prepare a treatment plan, share it with the hospitals and doctors I choose, and contact me. If the patient is under 18, I am their parent or guardian. I can withdraw this consent at any time. <a href="https://shifarahealth.com/privacy-policy/" target="_blank">Privacy Policy</a></span>
+                                </label>
+                                <button type="submit" class="btn btn-coral btn-lg w-100">Get My Free Treatment Plan <svg class="i"><use href="#i-arrow" /></svg></button>
+                                <button type="button" class="qf-back" data-step-to="1">← Change treatment</button>
+                            </div>
+                        </form>
+
+                        <p class="qf-status" hidden>Something went wrong while sending your request. Please try again — or <a href="https://wa.me/919971316164" target="_blank" rel="noopener" data-wa data-track="whatsapp_click">WhatsApp us</a> and we will take your details directly.</p>
+
+                        <!-- Shown after a confirmed submission -->
+                        <div class="qf-done" id="quoteSuccess" hidden>
+                            <span class="qf-done-ic"><svg class="i"><use href="#i-check" /></svg></span>
+                            <h3>Thank you! Your request is in.</h3>
+                            <p>Our medical case manager has your details and will reach out with the right guidance — usually within 24 hours.</p>
+                            <a href="https://wa.me/919971316164" class="btn btn-wa w-100" target="_blank" rel="noopener" data-wa data-track="whatsapp_click"><svg class="i"><use href="#i-wa" /></svg> WhatsApp Our Patient Coordinator</a>
+                        </div>
+
+                        <p class="qf-foot"><svg class="i"><use href="#i-shield" /></svg> Shared only with the hospitals you approve. No spam, no obligation.</p>
+                    </div>
+                    <a href="https://wa.me/919971316164" class="qf-alt" target="_blank" rel="noopener" data-wa data-track="whatsapp_click"><svg class="i"><use href="#i-wa" /></svg> Prefer WhatsApp? <b>Send your reports directly</b></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= HOSPITAL LOGOS ================= -->
+        <section class="logos" id="hospitals" aria-labelledby="logosTitle">
+            <div class="wrap">
+                <div class="logos-card">
+                    <p class="logos-title" id="logosTitle">Compare India's leading hospital groups in one free request</p>
+                    <ul class="logo-grid">
+                        <li><img src="img/logo/apollo.webp" alt="Apollo Hospitals" width="125" height="96" loading="lazy"></li>
+                        <li><img src="img/logo/medanta.webp" alt="Medanta – The Medicity" width="277" height="96" loading="lazy"></li>
+                        <li><img src="img/logo/fortis.webp" alt="Fortis Healthcare" width="234" height="96" loading="lazy"></li>
+                        <li><img src="img/logo/max.webp" alt="Max Healthcare" width="360" height="95" loading="lazy"></li>
+                        <li><img src="img/logo/blk-max.webp" alt="BLK-Max Super Speciality Hospital" width="360" height="88" loading="lazy"></li>
+                        <li><img src="img/logo/manipal.webp" alt="Manipal Hospitals" width="360" height="83" loading="lazy"></li>
+                        <li><img src="img/logo/artemis.webp" alt="Artemis Hospitals" width="267" height="96" loading="lazy"></li>
+                        <li><img src="img/logo/gleneagles.webp" alt="Gleneagles Hospitals" width="360" height="48" loading="lazy"></li>
+                        <li><img src="img/logo/nanavati-max.webp" alt="Nanavati Max Super Speciality Hospital" width="337" height="96" loading="lazy"></li>
+                        <li><img src="img/logo/marengo.webp" alt="Marengo Asia Hospitals" width="150" height="96" loading="lazy"></li>
+                        <li><img src="img/logo/hcg.webp" alt="HCG Cancer Centre" width="177" height="96" loading="lazy"></li>
+                        <li><img src="img/logo/rela.webp" alt="Rela Hospital" width="173" height="96" loading="lazy"></li>
+                    </ul>
+                    <dl class="stats">
+                        <div><dt>130+</dt><dd>Partner hospitals</dd></div>
+                        <div><dt>640+</dt><dd>Specialists</dd></div>
+                        <div><dt>100+</dt><dd>Treatments</dd></div>
+                        <div><dt>6</dt><dd>Medical city hubs</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DOCTORS ================= -->
+        <section class="sec" id="doctors">
+            <div class="wrap">
+                <div class="sec-head rv">
+                    <span class="eyebrow">Senior specialists</span>
+                    <h2>Have Your Reports Reviewed by <em>Chairmen &amp; Heads of Department</em></h2>
+                    <p>Name the specialist you want in your request and we ask for their opinion on your reports, along with a written cost estimate from their hospital.</p>
+                </div>
+                <div class="tabs" id="drTabs" role="tablist" aria-label="Filter specialists by treatment"></div>
+                <div class="dr-grid" id="drGrid" aria-live="polite"></div>
+                <div class="center"><button type="button" class="btn btn-ghost" id="drMore" hidden>Show all specialists <svg class="i"><use href="#i-chev" /></svg></button></div>
+                <noscript><p class="center">Send us your reports on <a href="https://wa.me/919971316164">WhatsApp</a> and name the specialist you want.</p></noscript>
+                <p class="fine center">Availability, consultation and surgery dates are confirmed by each hospital. Profiles are for information and are not a ranking or endorsement.</p>
+            </div>
+        </section>
+
+        <!-- ================= MID CTA ================= -->
+        <section class="band">
+            <div class="wrap band-in rv">
+                <div>
+                    <h2>Not sure which specialist is right for you?</h2>
+                    <p>Send your reports. Our medical team matches you with the right senior specialist and hospital for your condition and budget.</p>
+                </div>
+                <div class="band-act">
+                    <a href="#quote" class="btn btn-coral btn-lg" data-cta>Get free treatment plan <svg class="i"><use href="#i-arrow" /></svg></a>
+                    <a href="https://wa.me/919971316164" class="btn btn-wa btn-lg" target="_blank" rel="noopener" data-wa data-track="whatsapp_click"><svg class="i"><use href="#i-wa" /></svg> Send reports on WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CITIES ================= -->
+        <section class="sec sec-soft" id="cities">
+            <div class="wrap">
+                <div class="sec-head rv">
+                    <span class="eyebrow">Choose your city</span>
+                    <h2>Leading Hospitals in <em>India's Medical Cities</em></h2>
+                    <p>One case manager for every city. Tell us where you would like to be treated, or let us suggest a city based on your treatment, doctor and budget.</p>
+                </div>
+                <div class="tabs tabs-city" id="cityTabs" role="tablist" aria-label="Choose a city"></div>
+                <div class="city" id="cityPanel" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- ================= COSTS ================= -->
+        <section class="sec" id="costs">
+            <div class="wrap">
+                <div class="sec-head rv">
+                    <span class="eyebrow">Know the cost before you fly</span>
+                    <h2>Indicative Package Costs at <em>Accredited Hospitals</em></h2>
+                    <p>Package ranges from our partner hospitals. Your exact quote depends on your reports, hospital and room category, and is always shared in writing.</p>
+                </div>
+                <div class="cost-grid rv">
+                    <article class="cost"><h3>Coronary Artery Bypass (CABG)</h3><p class="from">from <b>$5,500</b></p><p class="rng">Range $5,500 – $8,500</p><a href="#quote" data-cta data-t="heart">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                    <article class="cost"><h3>Angioplasty &amp; Stent</h3><p class="from">from <b>$4,000</b></p><p class="rng">Range $4,000 – $5,500</p><a href="#quote" data-cta data-t="heart">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                    <article class="cost"><h3>Heart Valve Replacement</h3><p class="from">from <b>$9,000</b></p><p class="rng">Range $9,000 – $12,000</p><a href="#quote" data-cta data-t="heart">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                    <article class="cost"><h3>Total Knee Replacement</h3><p class="from">from <b>$5,500</b></p><p class="rng">Range $5,500 – $8,000</p><a href="#quote" data-cta data-t="ortho">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                    <article class="cost"><h3>Liver Transplant</h3><p class="from">from <b>$28,000</b></p><p class="rng">Range $28,000 – $40,000</p><a href="#quote" data-cta data-t="liver">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                    <article class="cost"><h3>Kidney Transplant</h3><p class="from">from <b>$12,500</b></p><p class="rng">Range $12,500 – $14,000</p><a href="#quote" data-cta data-t="kidney">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                    <article class="cost"><h3>Brain Tumour Surgery</h3><p class="from">from <b>$8,000</b></p><p class="rng">Range $8,000 – $18,000</p><a href="#quote" data-cta data-t="neuro">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                    <article class="cost"><h3>IVF Cycle</h3><p class="from">from <b>$2,500</b></p><p class="rng">Range $2,500 – $4,500</p><a href="#quote" data-cta data-t="ivf">Get exact quote <svg class="i"><use href="#i-arrow" /></svg></a></article>
+                </div>
+                <p class="fine center">Prices in USD. Indicative only, not a medical or price guarantee. Packages typically include surgeon and anaesthesia fees, hospital and ICU stay, and standard medicines.</p>
+            </div>
+        </section>
+
+        <!-- ================= HOW IT WORKS ================= -->
+        <section class="sec sec-soft" id="how">
+            <div class="wrap">
+                <div class="sec-head rv">
+                    <span class="eyebrow">How it works</span>
+                    <h2>From Reports to Recovery, <em>One Case Manager</em></h2>
+                </div>
+                <ol class="steps rv">
+                    <li><span class="n">01</span><h3>Share your reports</h3><p>Fill in the form or send scans, blood tests and prescriptions on WhatsApp.</p></li>
+                    <li><span class="n">02</span><h3>Get opinions &amp; costs</h3><p>Within 48 hours: doctor opinions and written estimates from up to 3 accredited hospitals.</p></li>
+                    <li><span class="n">03</span><h3>We plan the journey</h3><p>Medical visa letter, flights, airport pickup, stay near the hospital and interpreters.</p></li>
+                    <li><span class="n">04</span><h3>Treatment &amp; follow-up</h3><p>Your case manager stays with you in India, and video follow-ups continue after you fly home.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ================= INCLUDED ================= -->
+        <section class="sec" id="included">
+            <div class="wrap inc">
+                <div class="inc-copy rv">
+                    <span class="eyebrow">Zero service fee</span>
+                    <h2>Support for Your Whole Family, <em>Free of Charge</em></h2>
+                    <p>You pay only the hospital. Our coordination costs you nothing extra.</p>
+                    <a href="#quote" class="btn btn-coral btn-lg" data-cta>Start my free plan <svg class="i"><use href="#i-arrow" /></svg></a>
+                </div>
+                <ul class="inc-list rv">
+                    <li><svg class="i"><use href="#i-match" /></svg><b>Hospital &amp; doctor matching</b></li>
+                    <li><svg class="i"><use href="#i-doc" /></svg><b>Medical visa invitation letter</b></li>
+                    <li><svg class="i"><use href="#i-plane" /></svg><b>Airport pickup &amp; drop</b></li>
+                    <li><svg class="i"><use href="#i-chat" /></svg><b>Interpreters &amp; coordinators</b></li>
+                    <li><svg class="i"><use href="#i-home" /></svg><b>Stay near the hospital</b></li>
+                    <li><svg class="i"><use href="#i-sim" /></svg><b>Local SIM &amp; forex help</b></li>
+                    <li><svg class="i"><use href="#i-user" /></svg><b>One dedicated case manager</b></li>
+                    <li><svg class="i"><use href="#i-video" /></svg><b>Video follow-ups at home</b></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ================= FAQ ================= -->
+        <section class="sec sec-soft" id="faq">
+            <div class="wrap faq-wrap">
+                <div class="sec-head rv">
+                    <span class="eyebrow">Questions</span>
+                    <h2>Frequently Asked <em>Questions</em></h2>
+                </div>
+                <div class="faq">
+                    <details open>
+                        <summary>Can I choose a specific doctor?<svg class="i"><use href="#i-chev" /></svg></summary>
+                        <p>Yes. Name the doctor in your request, or tap "Chat on WhatsApp" on any profile above. We share your reports with that doctor's hospital and ask for their opinion and a written estimate. Appointment and surgery dates are confirmed by the hospital.</p>
+                    </details>
+                    <details>
+                        <summary>How much does Shifara Health charge?<svg class="i"><use href="#i-chev" /></svg></summary>
+                        <p>Nothing. You pay the hospital directly for your treatment. The treatment plan, cost estimates, visa letter, airport pickup and case manager support cost you nothing extra.</p>
+                    </details>
+                    <details>
+                        <summary>How quickly will I get a treatment plan?<svg class="i"><use href="#i-chev" /></svg></summary>
+                        <p>A case manager contacts you within 24 hours. Once we have your reports, you usually receive doctor opinions and written cost estimates from up to 3 hospitals within 48 hours.</p>
+                    </details>
+                    <details>
+                        <summary>Which reports should I send?<svg class="i"><use href="#i-chev" /></svg></summary>
+                        <p>Recent scans (MRI, CT, X-ray, echo), blood tests, biopsy or pathology reports, discharge summaries and current prescriptions. Photos of the reports on WhatsApp are fine.</p>
+                    </details>
+                    <details>
+                        <summary>How do I get a medical visa for India?<svg class="i"><use href="#i-chev" /></svg></summary>
+                        <p>Patients from most countries can apply for India's e-Medical Visa online. Once you choose a hospital, we arrange the hospital invitation letter and guide you through the application.</p>
+                    </details>
+                    <details>
+                        <summary>Which city should I choose?<svg class="i"><use href="#i-chev" /></svg></summary>
+                        <p>It depends on your treatment, the doctor you want, your budget and flight connections from your country. Tell us your preference, or we suggest the best fit and show you options side by side.</p>
+                    </details>
+                    <details>
+                        <summary>Is my medical information safe?<svg class="i"><use href="#i-chev" /></svg></summary>
+                        <p>Yes. Your reports are used only to prepare your treatment plan and are shared only with the hospitals and doctors you approve. You can withdraw consent or ask us to delete your data at any time.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FINAL CTA ================= -->
+        <section class="final" id="start">
+            <div class="wrap final-in">
+                <div class="final-copy rv">
+                    <span class="eyebrow eyebrow-dark">Start today</span>
+                    <h2>Your Treatment Plan Starts with <em>One Message</em></h2>
+                    <p>Tell us about the patient's condition. Within 48 hours you receive opinions and cost estimates from accredited hospitals, free of charge.</p>
+                    <ul class="ticks ticks-dark">
+                        <li><svg class="i"><use href="#i-check" /></svg> Reply within 24 hours</li>
+                        <li><svg class="i"><use href="#i-check" /></svg> English, Arabic, French &amp; Bengali</li>
+                        <li><svg class="i"><use href="#i-check" /></svg> No cost, no obligation</li>
+                    </ul>
+                    <div class="final-alt">
+                        <a href="https://wa.me/919971316164" class="btn btn-wa" target="_blank" rel="noopener" data-wa data-track="whatsapp_click"><svg class="i"><use href="#i-wa" /></svg> WhatsApp us</a>
+                        <a href="tel:+919971316164" class="btn btn-line" data-track="call_click"><svg class="i"><use href="#i-phone" /></svg> +91 99713 16164</a>
+                    </div>
+                </div>
+                <div class="qf qf-final rv">
+                    <h2 class="qf-title">Request a Free Call Back</h2>
+                    <form id="lpForm2" class="lead-form" data-form="International Patients - footer" data-success="quoteSuccess2" accept-charset="UTF-8"
+                        action="https://app.formester.com/forms/4RkE3znWs/submissions" method="POST" enctype="multipart/form-data">
+                        <input type="hidden" name="formSource" value="International Patients landing page – footer">
+                        <div class="fgrid">
+                            <label class="fld full"><span>Treatment needed</span>
+                                <select name="treatment" required data-treat-select>
+                                    <option value="">Select treatment</option>
+                                </select>
+                            </label>
+                            <label class="fld"><span>Your country</span>
+                                <select name="country" required data-country>
+                                    <option value="">Select country</option>
+                                </select>
+                            </label>
+                            <label class="fld"><span>Full name</span>
+                                <input name="fullName" required autocomplete="name" placeholder="Full name">
+                            </label>
+                            <label class="fld full"><span>WhatsApp / phone number</span>
+                                <input name="phone" type="tel" required autocomplete="tel" placeholder="With country code">
+                            </label>
+                        </div>
+                        <label class="consent">
+                            <input type="checkbox" name="consent" value="Yes" required>
+                            <span>I consent to Shifara Health using my details and health information to prepare a treatment plan, share it with the hospitals and doctors I choose, and contact me. If the patient is under 18, I am their parent or guardian. I can withdraw this consent at any time. <a href="https://shifarahealth.com/privacy-policy/" target="_blank">Privacy Policy</a></span>
+                        </label>
+                        <button type="submit" class="btn btn-coral btn-lg w-100">Request Free Call Back <svg class="i"><use href="#i-arrow" /></svg></button>
+                    </form>
+
+                    <p class="qf-status" hidden>Something went wrong while sending your request. Please try again — or <a href="https://wa.me/919971316164" target="_blank" rel="noopener" data-wa data-track="whatsapp_click">WhatsApp us</a> and we will take your details directly.</p>
+
+                    <!-- Shown after a confirmed submission -->
+                    <div class="qf-done" id="quoteSuccess2" hidden>
+                        <span class="qf-done-ic"><svg class="i"><use href="#i-check" /></svg></span>
+                        <h3>Thank you! Your request is in.</h3>
+                        <p>Our medical case manager has your details and will reach out with the right guidance — usually within 24 hours.</p>
+                        <a href="https://wa.me/919971316164" class="btn btn-wa w-100" target="_blank" rel="noopener" data-wa data-track="whatsapp_click"><svg class="i"><use href="#i-wa" /></svg> WhatsApp Our Patient Coordinator</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="ft">
+        <div class="wrap">
+            <p><b>Shifara Health</b> helps international patients find and travel to hospitals in India. We are not a hospital or a doctor, and information on this page is not medical advice. Treatment decisions are made by the treating doctor after examining the patient.</p>
+            <p>Hospital and doctor names, photos and logos are shown to identify hospitals and specialists in our network. Logos and trademarks belong to their respective owners. Listing is not a ranking or an endorsement. Costs are indicative.</p>
+            <nav class="ft-links" aria-label="Legal">
+                <a href="https://shifarahealth.com/privacy-policy/" target="_blank">Privacy Policy</a>
+                <a href="https://shifarahealth.com/medical-disclaimer/" target="_blank">Medical Disclaimer</a>
+                <a href="mailto:mail@shifarahealth.com">mail@shifarahealth.com</a>
+                <button type="button" class="ft-cookie" data-cookie-settings hidden>Cookie settings</button>
+            </nav>
+            <p class="ft-copy">© 2026 Shifara Health. All rights reserved.</p>
         </div>
-      </div>
+    </footer>
+
+    <!-- Mobile action bar -->
+    <nav class="mbar" aria-label="Quick contact">
+        <a href="tel:+919971316164" data-track="call_click"><svg class="i"><use href="#i-phone" /></svg>Call</a>
+        <a href="https://wa.me/919971316164" target="_blank" rel="noopener" class="mbar-wa" data-wa data-track="whatsapp_click"><svg class="i"><use href="#i-wa" /></svg>WhatsApp</a>
+        <a href="#quote" class="mbar-cta" data-cta>Free quote <svg class="i"><use href="#i-arrow" /></svg></a>
     </nav>
 
-    <!-- Mobile drawer -->
-    <div class="nav-drawer" id="navDrawer" hidden>
-      <ul class="drawer-links">
-        <li><a href="#procedures">Treatments</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#hospitals">Hospitals</a></li>
-        <li><a href="#doctors">Doctors</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#faqs">FAQ</a></li>
-      </ul>
-      <div class="drawer-actions">
-        <a class="btn btn-primary btn-block" href="#lead-form" data-event="form_intent">Get My Free Consultation</a>
-        <a class="btn btn-whatsapp btn-block" data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">
-          <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp Coordinator
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-
-    <!-- ========================================================
-         SECTION 1 — HERO  (primary conversion: free consultation)
-    ========================================================== -->
-    <section class="hero-bright" id="top">
-      <div class="hb-media" aria-hidden="true">
-        <img class="hb-img" src="assets/images/hero-bg.jpg" alt="" width="1376" height="768" fetchpriority="high">
-        <span class="hb-veil"></span>
-      </div>
-
-      <div class="container hb-grid">
-        <div class="hb-copy">
-          <p class="hb-chip"><span class="hb-chip-country">India</span>JCI · NABH · NABL accredited hospitals only</p>
-          <h1 class="hb-title">Accredited Hospital Care in&nbsp;India, <em>Guided</em> Every Step of&nbsp;the&nbsp;Way.</h1>
-          <p class="hb-lead">Share your reports and get a personalised treatment plan with hospital options and an upfront cost estimate. Free, with no obligation. Then let one case manager handle the visa, travel, stay and recovery.</p>
-
-          <ul class="hb-checks">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Save 60–80% vs US, UK &amp; Gulf</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> No waiting lists</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Free medical visa help</li>
-          </ul>
-
-          <div class="hb-cta">
-            <a class="btn btn-primary" href="#lead-form" data-event="form_intent">Get My Free Treatment Plan <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-whatsapp" data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">
-              <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg> Chat On WhatsApp
-            </a>
-          </div>
-
-          <dl class="hb-stats">
-            <div><dt>17+</dt><dd>Partner hospitals</dd></div>
-            <div><dt>50+</dt><dd>Specialist doctors</dd></div>
-            <div><dt>6</dt><dd>India medical hubs</dd></div>
-            <div><dt>160+</dt><dd>Countries on e-Medical Visa*</dd></div>
-          </dl>
-        </div>
-
-        <!-- 3-step treatment plan card -->
-        <div class="plan-card" id="lead-form">
-          <span class="plan-flag">100% free · Reply within 24 hrs</span>
-
-          <div class="plan-head">
-            <h2>Get Your Treatment Plan &amp; Cost Estimate</h2>
-            <p>Takes under a minute. A medical case manager reviews every request.</p>
-          </div>
-
-          <div class="plan-progress" aria-hidden="true">
-            <i class="is-on" data-seg="1"></i><i data-seg="2"></i><i data-seg="3"></i>
-          </div>
-
-          <!-- Leads are sent to Formester (CONFIG.formesterEndpoint) through a
-               hidden iframe AND to VS CRM (CONFIG.crmEndpoint) via fetch — see
-               js/script.js. These attributes keep the no-JS fallback working
-               (that path posts to Formester only). -->
-          <form id="enquiryForm" data-lead-form data-success="formSuccess" novalidate
-                action="https://app.formester.com/forms/4RkE3znWs/submissions"
-                method="POST" enctype="multipart/form-data" accept-charset="UTF-8">
-            <input type="hidden" name="formSource" value="International Patients landing page – hero">
-            <input type="hidden" name="treatment" value="" data-plan-treatment>
-
-            <!-- Step 1 · treatment -->
-            <div class="plan-step is-active" data-step="1" tabindex="-1">
-              <p class="plan-q">What treatment are you looking for?</p>
-              <div class="plan-pills" role="group" aria-label="Treatment needed">
-                <button type="button" class="plan-pill" data-value="Heart / Cardiac" aria-pressed="false">Heart / Cardiac</button>
-                <button type="button" class="plan-pill" data-value="Cancer" aria-pressed="false">Cancer</button>
-                <button type="button" class="plan-pill" data-value="Knee / Hip" aria-pressed="false">Knee / Hip</button>
-                <button type="button" class="plan-pill" data-value="Spine" aria-pressed="false">Spine</button>
-                <button type="button" class="plan-pill" data-value="Transplant" aria-pressed="false">Transplant</button>
-                <button type="button" class="plan-pill" data-value="IVF" aria-pressed="false">IVF</button>
-                <button type="button" class="plan-pill" data-value="Neuro" aria-pressed="false">Neuro</button>
-                <button type="button" class="plan-pill" data-value="Cosmetic" aria-pressed="false">Cosmetic</button>
-                <button type="button" class="plan-pill" data-value="Other / Not sure" aria-pressed="false">Other / Not sure</button>
-              </div>
-              <p class="plan-error" hidden>Please choose a treatment so a case manager can match the right specialist.</p>
-              <div class="plan-actions">
-                <button type="button" class="btn btn-navy btn-block" data-plan-next="2">Continue <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-              </div>
-            </div>
-
-            <!-- Step 2 · contact details -->
-            <div class="plan-step" data-step="2" tabindex="-1" hidden>
-              <p class="plan-q">How can our case manager reach you?</p>
-
-              <div class="field">
-                <label for="fullName">Full Name <em>*</em></label>
-                <input type="text" id="fullName" name="fullName" required autocomplete="name" placeholder="Patient or attendant name">
-                <span class="err" data-err="fullName"></span>
-              </div>
-
-              <div class="field">
-                <label for="phone">Phone / WhatsApp <em>*</em></label>
-                <div class="phone-field">
-                  <span class="dial" id="dialCode">+</span>
-                  <input type="tel" id="phone" name="phone" required inputmode="numeric" maxlength="15" autocomplete="tel" placeholder="Phone number">
-                </div>
-                <span class="err" data-err="phone"></span>
-              </div>
-
-              <div class="field">
-                <label for="country">Country <em>*</em></label>
-                <select id="country" name="country" data-country required>
-                  <option value="" disabled selected>Select your country</option>
-                </select>
-                <noscript>
-                  <p class="noscript-note">The country list needs JavaScript. Please WhatsApp or call us and we will take your details directly.</p>
-                </noscript>
-                <span class="err" data-err="country"></span>
-              </div>
-
-              <div class="plan-actions plan-actions--split">
-                <button type="button" class="btn btn-ghost-dark" data-plan-next="1">Back</button>
-                <button type="button" class="btn btn-navy" data-plan-next="3">Continue <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-              </div>
-            </div>
-
-            <!-- Step 3 · message + submit -->
-            <div class="plan-step" data-step="3" tabindex="-1" hidden>
-              <p class="plan-q">Anything the doctor should know?</p>
-
-              <div class="field">
-                <label for="message">Message <small>(optional)</small></label>
-                <textarea id="message" name="message" rows="3" placeholder="Diagnosis, treatment tried so far, preferred city — anything that helps us prepare"></textarea>
-              </div>
-
-              <div class="plan-actions plan-actions--split">
-                <button type="button" class="btn btn-ghost-dark" data-plan-next="2">Back</button>
-                <button type="submit" class="btn btn-primary" data-event="form_submit">Get My Treatment Plan <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-              </div>
-
-              <p class="form-privacy">
-                <svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>
-                Your information is confidential and shared only with relevant doctors and hospitals for medical evaluation and coordination.
-              </p>
-
-              <p class="form-status" hidden>Something went wrong while sending your request. Please try again — or <a data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">WhatsApp us</a> and we will take your details directly.</p>
-            </div>
-          </form>
-
-          <!-- Shown after successful submission -->
-          <div class="form-success" id="formSuccess" hidden>
-            <span class="success-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
-            <h3>Thank you! Your request is in.</h3>
-            <p>Our medical case manager has your details and will reach out with the right guidance — usually within 24 hours.</p>
-            <p class="success-note">Need help sooner?</p>
-            <a class="btn btn-whatsapp btn-block" data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">
-              <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp Our Patient Coordinator
-            </a>
-          </div>
-
-          <p class="plan-foot">
-            <svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>
-            Your medical information stays confidential and is shared only with relevant doctors and hospitals for medical evaluation.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 2 — TRUST BAR (3 published claims only)
-    ========================================================== -->
-    <section class="trustbar" aria-label="Why patients choose Shifara Health">
-      <div class="container trust-grid trust-grid--3">
-        <div class="trust-card reveal">
-          <span class="trust-num">60–80%</span>
-          <span class="trust-label">More affordable than treatment in the US or UK*</span>
-        </div>
-        <div class="trust-card reveal">
-          <span class="trust-num">160+</span>
-          <span class="trust-label">Countries on India’s e-Medical Visa*</span>
-        </div>
-        <div class="trust-card reveal">
-          <span class="trust-num trust-num-sm">JCI · NABH · NABL</span>
-          <span class="trust-label">Accredited partner hospital network</span>
-        </div>
-      </div>
-      <p class="container trust-footnote">*Savings vary by procedure and hospital. Visa eligibility rules change — confirm current e-Medical Visa requirements for your country. Accreditation is confirmed per hospital before your plan is finalised.</p>
-    </section>
-
-    <!-- ========================================================
-         SECTION 2b — THE RIGHT EXPERT (banner, doc image 3)
-         Headline per the treatment doc:
-         "Connect With the Right Medical Specialist in India"
-    ========================================================== -->
-    <section class="specialist-banner" aria-labelledby="specialistTitle">
-      <img class="sb-photo" src="assets/images/hero-slide-4.jpg" alt="" width="1200" height="896" loading="lazy">
-      <span class="sb-veil" aria-hidden="true"></span>
-      <div class="container sb-inner">
-        <div class="sb-copy">
-          <span class="sb-tag">The Right Expert</span>
-          <h2 id="specialistTitle">Connect With the Right Medical Specialist in India</h2>
-          <p>Share your reports once. We review them and connect you with specialists experienced in treating your condition at accredited partner hospitals across India.</p>
-          <a class="btn btn-ghost-gold" href="#doctors" data-event="doctor_profile_click">Find your specialist <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 3 — WHY CHOOSE SHIFARA HEALTH
-    ========================================================== -->
-    <section class="section support" id="why">
-      <div class="container">
-        <div class="section-head" data-overline="Why Shifara Health">
-          <h2>Your Guide, Support and Companion Through Medical Travel</h2>
-          <p>When treatment takes you to another country, the journey can feel overwhelming. Shifara Health is your guide, support and companion from your first conversation to your return home.</p>
-        </div>
-
-        <div class="support-grid">
-          <div class="card support-card reveal">
-            <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span>
-            <h3>One team, every step</h3>
-            <p>Visa, doctors, hospitals, accommodation and aftercare are coordinated by a single team.</p>
-          </div>
-          <div class="card support-card reveal">
-            <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-compass"/></svg></span>
-            <h3>The right expert for you</h3>
-            <p>We review your reports and connect you with specialists suited to your condition.</p>
-          </div>
-          <div class="card support-card reveal">
-            <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg></span>
-            <h3>Transparent costs</h3>
-            <p>Indicative cost ranges up front and a personalised estimate before you commit.</p>
-          </div>
-          <div class="card support-card reveal">
-            <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span>
-            <h3>Support beyond discharge</h3>
-            <p>Follow-up consultations, records and recovery guidance continue after treatment.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 4 — INTERNATIONAL PATIENT SERVICES
-    ========================================================== -->
-    <section class="section services" id="services">
-      <div class="container">
-        <div class="section-head" data-overline="International Patient Desk">
-          <h2>Personal Support at Every Stage of Your Medical Journey</h2>
-          <p>Shifara Health’s international patient desk gives you personal attention at every stage — before you travel, while you are in India and after you return home.</p>
-        </div>
-
-        <ul class="services-list">
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Free medical opinion before you travel, based on your reports</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Hospital and specialist appointments arranged in advance</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Medical visa help, invitation letters and travel documentation</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Flights, airport pickup and local transport</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Interpreter and translation support</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Dietary support based on your preferences and medical needs</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Accommodation for the patient and accompanying family or attendants</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Cost estimates and guidance on treatment packages</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Recovery stays, nurses and caregivers after discharge</li>
-          <li class="reveal"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Follow-up consultations and remote reviews after you return home</li>
-        </ul>
-
-        <div class="estimate-band reveal">
-          <div>
-            <h3>Planning treatment in India?</h3>
-            <p>Share your reports and get an estimated cost for the treatment plan advised by a specialist.</p>
-          </div>
-          <a class="btn btn-accent-solid" href="#contact" data-event="form_intent">Get an Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 5 — TREATMENTS (8-treatment slider, per doc)
-    ========================================================== -->
-    <section class="section types" id="procedures">
-      <div class="container">
-        <div class="section-head" data-overline="Treatments We Coordinate">
-          <h2>Medical Procedures We Coordinate in India</h2>
-          <p>Eight of the treatments international patients ask us for most, shown in a slider with indicative costs. Your final estimate is prepared after a specialist reviews your reports.</p>
-        </div>
-
-        <div class="proc-slider" data-slider>
-          <div class="row-track" id="procTrack" tabindex="0" aria-label="Treatment cards — scroll horizontally to see more treatments">
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-cabg.jpg" alt="Cardiac surgery team in the operating theatre" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 01</span>
-              <h3>Coronary Artery Bypass (CABG)</h3>
-              <p class="proc-lead">Specialised cardiac care with guidance throughout your treatment journey.</p>
-              <p class="proc-desc">Coronary artery bypass grafting (CABG) is a surgical procedure used to improve blood flow to the heart by creating an alternative route around blocked or narrowed arteries. Shifara reviews your cardiac reports, connects you with experienced cardiac surgeons and coordinates consultations, hospital admission, travel and post-surgery follow-up.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$5,500 – $8,500</strong></p>
-                <small>Indicative cost; final estimate depends on medical assessment and treatment requirements.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get a CABG treatment estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-knee.jpg" alt="Orthopaedic surgeons during a knee replacement" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 02</span>
-              <h3>Total Knee Replacement</h3>
-              <p class="proc-lead">Restore mobility with personalised joint replacement care.</p>
-              <p class="proc-desc">Total knee replacement involves replacing damaged joint surfaces with artificial implants to help relieve pain and improve mobility. Shifara reviews your X-rays, scans and medical history, connects you with orthopaedic specialists and coordinates consultations, surgery, rehabilitation, recovery stay and follow-up care.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$5,500 – $8,000</strong></p>
-                <small>Indicative cost; final pricing depends on implant selection, procedure and medical assessment.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get a knee replacement estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-liver.jpg" alt="Surgical team preparing for a transplant procedure" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 03</span>
-              <h3>Liver Transplant</h3>
-              <p class="proc-lead">Comprehensive transplant coordination from evaluation to recovery.</p>
-              <p class="proc-desc">A liver transplant involves replacing a diseased or failing liver with a healthy donor liver. The process requires detailed medical evaluation, donor assessment and specialised surgical care. Shifara reviews your medical records, coordinates transplant consultations and supports you with hospital admission, travel arrangements, accommodation and post-transplant follow-up.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$28,000 – $40,000</strong></p>
-                <small>Indicative cost; final estimate depends on donor evaluation, procedure and clinical requirements.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get a liver transplant estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-ivf.jpg" alt="Early-stage embryos viewed under a microscope" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 04</span>
-              <h3>IVF Cycle</h3>
-              <p class="proc-lead">Personalised fertility care with guidance at every stage.</p>
-              <p class="proc-desc">In vitro fertilisation (IVF) is an assisted reproductive procedure that involves fertilising an egg with sperm in a laboratory before transferring an embryo into the uterus. Shifara helps review your fertility history, connects you with fertility specialists and coordinates consultations, treatment planning, appointments and follow-up support throughout the IVF journey.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$2,500 – $4,500</strong></p>
-                <small>Indicative cost; final pricing depends on the treatment protocol and additional procedures required.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get an IVF treatment estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-brain.jpg" alt="Neurosurgery team member in the operating theatre" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 05</span>
-              <h3>Brain Tumour Surgery</h3>
-              <p class="proc-lead">Specialised neurosurgical care with coordinated patient support.</p>
-              <p class="proc-desc">Brain tumour surgery involves removing all or part of a tumour from the brain, depending on its type, size and location. Shifara reviews MRI scans, diagnostic reports and medical history, connects you with neurosurgical specialists and coordinates consultations, surgical planning, hospital admission, recovery arrangements and follow-up care.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$8,000 – $18,000</strong></p>
-                <small>Indicative cost; final estimate depends on tumour type, surgical complexity and clinical requirements.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get a brain tumour surgery estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-hair.jpg" alt="Surgeon performing a hair restoration procedure" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 06</span>
-              <h3>Hair Transplant</h3>
-              <p class="proc-lead">Personalised hair restoration with specialist-led treatment planning.</p>
-              <p class="proc-desc">Hair transplantation is a procedure that relocates hair follicles from a donor area to areas experiencing hair loss or thinning. Shifara connects you with hair restoration specialists, helps coordinate consultations and treatment planning, and assists with travel, accommodation, procedure scheduling and post-treatment follow-up.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$1,800 – $3,500</strong></p>
-                <small>Indicative cost; final pricing depends on graft requirements and the selected procedure.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get a hair transplant estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-dental.jpg" alt="Model of a dental implant beside a replacement tooth" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 07</span>
-              <h3>Dental Implants</h3>
-              <p class="proc-lead">Restore your smile with personalised dental restoration care.</p>
-              <p class="proc-desc">Dental implants are artificial tooth roots placed into the jawbone to support replacement teeth. Shifara helps review your dental scans and reports, connects you with implant specialists and coordinates consultations, treatment scheduling, travel arrangements and post-procedure follow-up.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$800 – $2,000</strong></p>
-                <small>Indicative cost; final pricing depends on the number of implants, materials and additional procedures.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get a dental implant estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-            <article class="card proc-card reveal">
-              <figure class="proc-media"><img src="assets/images/treatments/proc-lasik.jpg" alt="Laser vision correction suite" width="720" height="450" loading="lazy" decoding="async"></figure>
-              <span class="proc-tag">Treatment 08</span>
-              <h3>LASIK (Both Eyes)</h3>
-              <p class="proc-lead">Explore vision correction options with personalised eye care.</p>
-              <p class="proc-desc">LASIK is a laser-assisted vision correction procedure designed to reduce dependence on glasses or contact lenses. Shifara connects you with ophthalmology specialists, coordinates eye examinations and eligibility assessments, and assists with treatment scheduling, travel arrangements and post-procedure follow-up.</p>
-              <div class="proc-price">
-                <p class="proc-price-line"><span class="proc-price-from">Starting from</span> <strong>$900 – $2,500</strong></p>
-                <small>Indicative cost; final estimate depends on the laser technique and individual eye assessment.</small>
-              </div>
-              <div class="proc-links">
-                <a href="#contact" data-event="form_intent">Get a LASIK treatment estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-              </div>
-            </article>
-
-          </div>
-
-          <div class="row-nav" data-slider-nav>
-            <button type="button" class="row-arrow row-prev" aria-label="Previous treatments"><svg class="ic" aria-hidden="true"><use href="#i-chevl"/></svg></button>
-            <button type="button" class="row-arrow row-next" aria-label="More treatments"><svg class="ic" aria-hidden="true"><use href="#i-chevr"/></svg></button>
-          </div>
-        </div>
-
-        <p class="cost-disclaimer">Costs shown are indicative ranges from Shifara’s treatment pages and vary by hospital, doctor, treatment plan and your medical condition. A final estimate is given after your reports are reviewed.</p>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 5b — PARTNER ASSOCIATED (17+ partner hospitals,
-         per doc: logo marquee + accreditation chips)
-    ========================================================== -->
-    <section class="section partners" id="partners">
-      <div class="container">
-        <div class="section-head" data-overline="Partner Network">
-          <h2><strong>17+ Partner Hospitals,</strong> <em>One Trusted Guide</em></h2>
-          <p>We partner only with JCI and NABH accredited hospitals in India, so you compare real options side by side.</p>
-        </div>
-
-        <ul class="partner-chips reveal">
-          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> JCI accredited</li>
-          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> NABH accredited</li>
-          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> NABL labs</li>
-        </ul>
-      </div>
-
-      <div class="partner-rows" aria-label="Partner hospital logos">
-        <div class="partner-row" data-marquee>
-          <ul>
-            <li><img src="assets/images/hospitals/apollo.png" alt="Apollo Hospitals" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/artemis.png" alt="Artemis Hospital" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/fortis.png" alt="Fortis Healthcare" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/gleneagles.jpg" alt="Gleneagles Hospital" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/hcg.jpg" alt="HCG Hospitals" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/manipal.jpg" alt="Manipal Hospitals" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/marengo.png" alt="Marengo Hospital" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/max-healthcare.png" alt="Max Healthcare" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/medanta.png" alt="Medanta – The Medicity" loading="eager" decoding="async"></li>
-          </ul>
-          <ul aria-hidden="true">
-            <li><img src="assets/images/hospitals/apollo.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/artemis.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/fortis.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/gleneagles.jpg" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/hcg.jpg" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/manipal.jpg" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/marengo.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/max-healthcare.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/medanta.png" alt="" loading="lazy" decoding="async"></li>
-          </ul>
-        </div>
-        <div class="partner-row" data-marquee>
-          <ul>
-            <li><img src="assets/images/hospitals/medicover-fertility.jpg" alt="Medicover Fertility" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/nanavati-max.png" alt="Nanavati Max Super Speciality Hospital" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/prime-super-speciality.jpg" alt="Prime Super Speciality Hospital" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/rela.png" alt="Rela Hospital" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/shalby.png" alt="Shalby Hospitals" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/venkateshwar.jpg" alt="Venkateshwar Hospital" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/wockhardt.png" alt="Wockhardt Hospitals" loading="eager" decoding="async"></li>
-            <li><img src="assets/images/hospitals/world-ivf.jpg" alt="World IVF Centre" loading="eager" decoding="async"></li>
-          </ul>
-          <ul aria-hidden="true">
-            <li><img src="assets/images/hospitals/medicover-fertility.jpg" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/nanavati-max.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/prime-super-speciality.jpg" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/rela.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/shalby.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/venkateshwar.jpg" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/wockhardt.png" alt="" loading="lazy" decoding="async"></li>
-            <li><img src="assets/images/hospitals/world-ivf.jpg" alt="" loading="lazy" decoding="async"></li>
-          </ul>
-        </div>
-      </div>
-
-      <p class="partners-note">
-        Hospital and brand names belong to their respective owners and are shown for reference.
-      </p>
-      <div class="partners-cta reveal">
-        <a class="btn btn-outline" href="#hospitals" data-event="hospital_profile_click">View Hospital Directory by Speciality <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 6 — PARTNER HOSPITALS (tabbed by treatment)
-    ========================================================== -->
-    <section class="section hospitals" id="hospitals">
-      <div class="container">
-        <div class="section-head" data-overline="Partner Hospitals">
-          <h2>Leading Hospitals Across India’s Medical Hubs</h2>
-          <p>Shifara works with multi-speciality and dedicated hospitals in Delhi NCR, Mumbai and Ahmedabad. Hospital options are matched to your treatment, reports and preferences.</p>
-        </div>
-
-        <div class="tabs-wrap pill-tabs" data-tabs>
-          <div class="tabs-menu" role="tablist" aria-label="Hospitals by treatment">
-            <button class="tab-btn is-active" role="tab" aria-selected="true" data-panel="h-kidney">Kidney Transplant</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="h-knee">Knee &amp; Hip</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="h-bariatric">Bariatric Surgery</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="h-cosmetic">Cosmetic Surgery</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="h-bmt">Bone Marrow Transplant</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="h-spine">Spine Surgery</button>
-          </div>
-
-          <div class="tab-panels">
-
-            <div class="tab-panel is-active" id="h-kidney" role="tabpanel">
-              <div class="panel-head"><h3>Kidney Transplant</h3><span>5 partner hospitals</span></div>
-              <div class="hospital-list">
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Indraprastha Apollo Hospitals</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Artemis Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Fortis Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Noida</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Nanavati Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Mumbai</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-              </div>
-              <p class="panel-note">Accreditation (JCI / NABH / NABL) is confirmed for each hospital before your plan is finalised. All transplant evaluations and procedures follow applicable medical and legal requirements.</p>
-            </div>
-
-            <div class="tab-panel" id="h-knee" role="tabpanel">
-              <div class="panel-head"><h3>Knee &amp; Hip Replacement</h3><span>6 partner hospitals</span></div>
-              <div class="hospital-list">
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Artemis Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Indraprastha Apollo Hospitals</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Fortis Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Noida</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Primus Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Marengo Asia Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-              </div>
-              <p class="panel-note">Accreditation (JCI / NABH / NABL) is confirmed for each hospital before your plan is finalised.</p>
-            </div>
-
-            <div class="tab-panel" id="h-bariatric" role="tabpanel">
-              <div class="panel-head"><h3>Bariatric Surgery</h3><span>5 partner hospitals</span></div>
-              <div class="hospital-list">
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Indraprastha Apollo Hospitals</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Fortis Memorial Research Institute</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Nanavati Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Mumbai</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>BLK-Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-              </div>
-              <p class="panel-note">Accreditation (JCI / NABH / NABL) is confirmed for each hospital before your plan is finalised.</p>
-            </div>
-
-            <div class="tab-panel" id="h-cosmetic" role="tabpanel">
-              <div class="panel-head"><h3>Cosmetic Surgery</h3><span>5 partner hospitals</span></div>
-              <div class="hospital-list">
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Marengo Asia Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>CK Birla Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Artemis Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>BLK-Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Park Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-              </div>
-              <p class="panel-note">Accreditation (JCI / NABH / NABL) is confirmed for each hospital before your plan is finalised.</p>
-            </div>
-
-            <div class="tab-panel" id="h-bmt" role="tabpanel">
-              <div class="panel-head"><h3>Bone Marrow Transplant</h3><span>3 partner hospitals</span></div>
-              <div class="hospital-list">
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>BLK-Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Artemis Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Marengo Asia CIMS Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Ahmedabad</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-              </div>
-              <p class="panel-note">This section covers adult bone marrow transplant. Accreditation (JCI / NABH / NABL) is confirmed for each hospital before your plan is finalised.</p>
-            </div>
-
-            <div class="tab-panel" id="h-spine" role="tabpanel">
-              <div class="panel-head"><h3>Spine Surgery</h3><span>6 partner hospitals</span></div>
-              <div class="hospital-list">
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi &amp; Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Indraprastha Apollo Hospitals</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Artemis Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>BLK-Max Super Speciality Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Delhi</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Marengo Asia Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-                <div class="hospital-row">
-                  <span class="icon-badge"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg></span>
-                  <div class="hospital-row-body">
-                    <h4>Shalby Sanar International Hospital</h4>
-                    <span class="city"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Gurgaon</span>
-                    <a class="card-link" href="#contact" data-event="hospital_profile_click">Get Estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                  </div>
-                </div>
-              </div>
-              <p class="panel-note">Accreditation (JCI / NABH / NABL) is confirmed for each hospital before your plan is finalised.</p>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 7 — SPECIALISTS (tabbed by treatment)
-    ========================================================== -->
-    <section class="section experts" id="doctors">
-      <div class="container">
-        <div class="section-head" data-overline="Specialists in Shifara’s Network">
-          <h2>Experienced Specialists for Your Treatment</h2>
-          <p>Senior nephrologists, orthopaedic surgeons, bariatric and plastic surgeons, haematologists and spine specialists across Shifara’s partner hospitals.</p>
-        </div>
-
-        <div class="tabs-wrap pill-tabs" data-tabs>
-          <div class="tabs-menu" role="tablist" aria-label="Doctors by treatment">
-            <button class="tab-btn is-active" role="tab" aria-selected="true" data-panel="d-kidney">Kidney Transplant</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="d-knee">Knee &amp; Hip</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="d-bariatric">Bariatric Surgery</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="d-cosmetic">Cosmetic Surgery</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="d-bmt">Bone Marrow Transplant</button>
-            <button class="tab-btn" role="tab" aria-selected="false" data-panel="d-spine">Spine Surgery</button>
-          </div>
-
-          <div class="tab-panels">
-
-            <div class="tab-panel is-active" id="d-kidney" role="tabpanel">
-              <div class="panel-head"><h3>Kidney Transplant</h3><span>4 specialists</span></div>
-              <div class="doc-grid">
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-akhil-mishra.jpg" alt="Dr. Akhil Mishra" loading="lazy">
-                  <h3>Dr. Akhil Mishra</h3>
-                  <p class="doc-role" title="MBBS, MD (General Medicine), DM (Nephrology)">Senior Consultant – Department of Nephrology &amp; Kidney Transplantation</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Indraprastha Apollo Hospitals, Delhi</p>
-                  <span class="doc-exp">40+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-ashok-sarin.jpg" alt="Dr. Ashok Sarin" loading="lazy">
-                  <h3>Dr. Ashok Sarin</h3>
-                  <p class="doc-role" title="MBBS, MD (General Medicine), DM (Nephrology)">Senior Consultant – Department of Nephrology &amp; Renal Care</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Indraprastha Apollo Hospitals, Delhi</p>
-                  <span class="doc-exp">38+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-dinesh-khullar.jpg" alt="Dr. Dinesh Khullar" loading="lazy">
-                  <h3>Dr. Dinesh Khullar</h3>
-                  <p class="doc-role" title="MBBS, MD (Medicine), DM (Nephrology), FICP, FASN, FISN">Chairman &amp; Head – Department of Nephrology &amp; Renal Transplant Medicine</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Max Super Speciality Hospital, Delhi</p>
-                  <span class="doc-exp">36+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-manju-aggarwal.jpg" alt="Dr. Manju Aggarwal" loading="lazy">
-                  <h3>Dr. Manju Aggarwal</h3>
-                  <p class="doc-role" title="MBBS, MD (Medicine), DNB (Nephrology)">Chief – Medical Services &amp; Principal Director – Nephrology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Artemis Hospital, Gurgaon</p>
-                  <span class="doc-exp">36+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-              </div>
-            </div>
-
-            <div class="tab-panel" id="d-knee" role="tabpanel">
-              <div class="panel-head"><h3>Knee &amp; Hip Replacement</h3><span>4 specialists</span></div>
-              <div class="doc-grid">
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-prof-s-k-s-marya-2.png" alt="Dr. (Prof.) S. K. S. Marya" loading="lazy">
-                  <h3>Dr. (Prof.) S. K. S. Marya</h3>
-                  <p class="doc-role" title="MBBS, MS (Orthopedics), DNB (Orthopedics), MCh (Orthopedics, Liverpool, UK), FRCS (England)">Chairman &amp; Chief – Max Institute of Musculoskeletal Sciences</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Max Super Speciality Hospital, Gurgaon</p>
-                  <span class="doc-exp">40+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-pradeep-b-bhosale.jpg" alt="Dr. Pradeep B. Bhosale" loading="lazy">
-                  <h3>Dr. Pradeep B. Bhosale</h3>
-                  <p class="doc-role" title="MBBS, MS (Orthopedics), D.Orth, DNB (Orthopedics), Ranawat Fellow (USA)">Senior Director &amp; Chief – Joint Replacement &amp; Orthopedics</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Nanavati Max Super Speciality Hospital, Mumbai</p>
-                  <span class="doc-exp">40+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-raju-vaishya.jpg" alt="Dr. Raju Vaishya" loading="lazy">
-                  <h3>Dr. Raju Vaishya</h3>
-                  <p class="doc-role" title="MBBS, MS (Orthopedics), MCh (Orthopedics, Liverpool, UK), FRCS (England)">Senior Consultant – Department of Orthopedics, Joint Replacement &amp; Arthroscopy</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Indraprastha Apollo Hospitals, Delhi</p>
-                  <span class="doc-exp">40+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-yash-gulati.jpg" alt="Dr. Yash Gulati" loading="lazy">
-                  <h3>Dr. Yash Gulati</h3>
-                  <p class="doc-role" title="MBBS, MS (Orthopedics), MCh (Orthopedics, UK), Dip. Sports Medicine (Dublin)">Senior Consultant – Department of Orthopedics, Joint Replacement &amp; Spine Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Indraprastha Apollo Hospitals, Delhi</p>
-                  <span class="doc-exp">38+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-              </div>
-            </div>
-
-            <div class="tab-panel" id="d-bariatric" role="tabpanel">
-              <div class="panel-head"><h3>Bariatric Surgery</h3><span>4 specialists</span></div>
-              <div class="doc-grid">
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-anjali-kumar.png" alt="Dr. Anjali Kumar" loading="lazy">
-                  <h3>Dr. Anjali Kumar</h3>
-                  <p class="doc-role" title="MBBS, MD (Obstetrics &amp; Gynaecology), FICMCH, FMAS">Director &amp; Head – Obstetrics &amp; Gynaecology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> CK Birla Hospital, Gurgaon</p>
-                  <span class="doc-exp">35+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-b-d-hasija.jpg" alt="Dr. B. D. Hasija" loading="lazy">
-                  <h3>Dr. B. D. Hasija</h3>
-                  <p class="doc-role" title="MBBS, MD (Obstetrics &amp; Gynecology)">Director &amp; Head – Obstetrics &amp; Gynecology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Park Hospital, Gurgaon</p>
-                  <span class="doc-exp">35+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-renu-kishan.png" alt="Dr. Renu Kishan" loading="lazy">
-                  <h3>Dr. Renu Kishan</h3>
-                  <p class="doc-role" title="MBBS, MS (Obstetrics &amp; Gynaecology)">Senior Consultant – Obstetrics &amp; Gynaecology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> CK Birla Hospital, Gurgaon</p>
-                  <span class="doc-exp">30+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-suman-lal.png" alt="Dr. Suman Lal" loading="lazy">
-                  <h3>Dr. Suman Lal</h3>
-                  <p class="doc-role" title="MBBS, MD (Obstetrics &amp; Gynecology), FICOG">Director – Department of Obstetrics &amp; Gynecology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Max Super Speciality Hospital, Gurgaon</p>
-                  <span class="doc-exp">28+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-              </div>
-            </div>
-
-            <div class="tab-panel" id="d-cosmetic" role="tabpanel">
-              <div class="panel-head"><h3>Cosmetic Surgery</h3><span>4 specialists</span></div>
-              <div class="doc-grid">
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-shahin-nooreyezdan.jpg" alt="Dr. Shahin Nooreyezdan" loading="lazy">
-                  <h3>Dr. Shahin Nooreyezdan</h3>
-                  <p class="doc-role" title="MBBS, MS (General Surgery), MCh (Plastic Surgery)">Senior Consultant &amp; Head of Aesthetic Surgery – Department of Plastic, Cosmetic &amp; Reconstructive Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Indraprastha Apollo Hospitals, Delhi</p>
-                  <span class="doc-exp">35+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-manoj-johar.png" alt="Dr. Manoj Johar" loading="lazy">
-                  <h3>Dr. Manoj Johar</h3>
-                  <p class="doc-role" title="MBBS, MS (General Surgery), MCh (Plastic Surgery)">Principal Director &amp; Head – Department of Plastic, Aesthetic &amp; Reconstructive Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Max Super Speciality Hospital, Delhi</p>
-                  <span class="doc-exp">32+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-amitabh-singh.png" alt="Dr. Amitabh Singh" loading="lazy">
-                  <h3>Dr. Amitabh Singh</h3>
-                  <p class="doc-role" title="MBBS, MS (General Surgery), DNB (General Surgery), MCh (Plastic Surgery), Fellowship in Aesthetic Plastic Surgery Clinical">Director &amp; Head – Plastic Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Marengo Asia Hospital, Gurgaon</p>
-                  <span class="doc-exp">30+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-avtar-singh-bath.png" alt="Dr. Avtar Singh Bath" loading="lazy">
-                  <h3>Dr. Avtar Singh Bath</h3>
-                  <p class="doc-role" title="MBBS, MS (General Surgery), MCh (Plastic Surgery)">Senior Director – Plastic &amp; Reconstructive Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> BLK-Max Super Speciality Hospital, Delhi</p>
-                  <span class="doc-exp">30+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-              </div>
-            </div>
-
-            <div class="tab-panel" id="d-bmt" role="tabpanel">
-              <div class="panel-head"><h3>Bone Marrow Transplant (Adult)</h3><span>4 specialists</span></div>
-              <div class="doc-grid">
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-bhawana-awasthy.png" alt="Dr. Bhawana Awasthy" loading="lazy">
-                  <h3>Dr. Bhawana Awasthy</h3>
-                  <p class="doc-role" title="MBBS, MD (Medicine), DNB (Hematology)">Senior Consultant – Medical Oncology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> CK Birla Hospital, Gurgaon</p>
-                  <span class="doc-exp">33+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-gurdeep-singh-sethi.png" alt="Dr. Gurdeep Singh Sethi" loading="lazy">
-                  <h3>Dr. Gurdeep Singh Sethi</h3>
-                  <p class="doc-role">MBBS, MD, Diplomate – American Board of Internal Medicine (Internal Medicine), Hematology &amp; Medical Oncology Founder &amp; Lead Doctor – Medical Oncology and Hematology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Millennium Cancer Center, Gurgaon</p>
-                  <span class="doc-exp">30+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-dharma-chaudhry.png" alt="Dr. Dharma Chaudhry" loading="lazy">
-                  <h3>Dr. Dharma Chaudhry</h3>
-                  <p class="doc-role" title="MBBS, MD (Medicine), DM (Clinical Hematology)">Senior Director &amp; HOD – Bone Marrow Transplant &amp; Hematology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> BLK-Max Super Speciality Hospital, Delhi</p>
-                  <span class="doc-exp">25+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-a-venugopal.jpg" alt="Dr. A. Venugopal" loading="lazy">
-                  <h3>Dr. A. Venugopal</h3>
-                  <p class="doc-role" title="MBBS, MD (Pediatrics), DM (Clinical Hematology)">Senior Director &amp; Head – Bone Marrow Transplant (BMT) &amp; Hematology</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Medicover Hospitals, Hyderabad</p>
-                  <span class="doc-exp">22+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-              </div>
-            </div>
-
-            <div class="tab-panel" id="d-spine" role="tabpanel">
-              <div class="panel-head"><h3>Spine Surgery</h3><span>4 specialists</span></div>
-              <div class="doc-grid">
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-krishan-kumar-yadav.png" alt="Dr. Krishan Kumar Yadav" loading="lazy">
-                  <h3>Dr. Krishan Kumar Yadav</h3>
-                  <p class="doc-role" title="MBBS, MS (General Surgery), MCh (Neurosurgery) Clinical">Director, Professor &amp; HOD – Neurosurgery &amp; Neurospine Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Marengo Asia Hospital, Gurgaon</p>
-                  <span class="doc-exp">35+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-prof-satnam-singh-chhabra.jpg" alt="Dr. (Prof.) Satnam Singh Chhabra" loading="lazy">
-                  <h3>Dr. (Prof.) Satnam Singh Chhabra</h3>
-                  <p class="doc-role" title="MBBS, MS (General Surgery), MCh (Neurosurgery)">Senior Consultant &amp; Head – Department of Spine Surgery &amp; Neurosurgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Indraprastha Apollo Hospitals, Delhi</p>
-                  <span class="doc-exp">33+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-v-surya-prakash.jpg" alt="Dr. V. Surya Prakash" loading="lazy">
-                  <h3>Dr. V. Surya Prakash</h3>
-                  <p class="doc-role" title="MBBS, MS (Orthopedics)">Senior Director &amp; Chief – Orthopedics &amp; Spine Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Medicover Hospitals, Hyderabad</p>
-                  <span class="doc-exp">25+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-                <article class="card doc-card">
-                  <img class="doc-photo" src="assets/images/doctors/dr-manish-rawat.png" alt="Dr. Manish Rawat" loading="lazy">
-                  <h3>Dr. Manish Rawat</h3>
-                  <p class="doc-role" title="MBBS, MS (General Surgery), MCh (Neurosurgery)">Senior Consultant – Neurosurgery &amp; Spine Surgery</p>
-                  <p class="doc-meta"><svg class="ic" aria-hidden="true"><use href="#i-hospital"/></svg> Park Hospital, Gurgaon</p>
-                  <span class="doc-exp">17+ years experience</span>
-                  <a class="card-link" href="#contact" data-event="form_intent">Request Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-                </article>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 8 — PATIENT STORY
-    ========================================================== -->
-    <section class="section stories" id="stories">
-      <div class="container">
-        <div class="section-head" data-overline="Patient Voices">
-          <h2>Patient Stories</h2>
-          <p>Real experiences from international patients who travelled to India for treatment and recovery support.</p>
-        </div>
-
-        <div class="stories-row">
-          <figure class="stories-illo reveal">
-            <img src="assets/images/step-down-care.jpg" alt="Comfortable recovery room and step-down care suite" width="340" height="240" loading="lazy">
-            <figcaption class="stories-illo-caption">Comfortable recovery stays and dedicated step-down care after hospital discharge.</figcaption>
-          </figure>
-
-          <div class="story-scroller" data-slider>
-            <div class="row-track" id="storyTrack" tabindex="0" aria-label="Patient stories — scroll horizontally to read more">
-              <figure class="story-slot reveal">
-                <div class="story-photo-box">
-                  <span class="story-initials" aria-hidden="true">GO</span>
-                  <div>
-                    <strong>Grace O.</strong>
-                    <p class="ph-line"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Nigeria</p>
-                  </div>
-                </div>
-                <blockquote>“The recovery home in Gurgaon felt like a hotel with a nurse on call. Best decision for post-op care.”</blockquote>
-                <figcaption><strong>Knee Replacement</strong> · Treated in Gurgaon</figcaption>
-              </figure>
-
-              <figure class="story-slot reveal">
-                <div class="story-photo-box">
-                  <span class="story-initials" aria-hidden="true">TF</span>
-                  <div>
-                    <strong>Tariq &amp; Fatima A.</strong>
-                    <p class="ph-line"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Kuwait</p>
-                  </div>
-                </div>
-                <blockquote>“From our first enquiry in Kuwait, the team gave us clarity and reassurance. The surgical team was remarkable, and our coordinator was beside us every day.”</blockquote>
-                <figcaption><strong>Colorectal Surgery &amp; Post-Op Care</strong> · From Kuwait</figcaption>
-              </figure>
-
-              <figure class="story-slot reveal">
-                <div class="story-photo-box">
-                  <span class="story-initials" aria-hidden="true">AO</span>
-                  <div>
-                    <strong>Amara O.</strong>
-                    <p class="ph-line"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Nigeria</p>
-                  </div>
-                </div>
-                <blockquote>“Travelling from Nigeria for cancer care was daunting, but Shifara Health helped with our medical visa, met us at the airport, and made us feel genuinely cared for.”</blockquote>
-                <figcaption><strong>Breast Cancer Precision Oncology</strong> · From Nigeria</figcaption>
-              </figure>
-
-              <figure class="story-slot reveal">
-                <div class="story-photo-box">
-                  <span class="story-initials" aria-hidden="true">RK</span>
-                  <div>
-                    <strong>Reza &amp; Maryam K.</strong>
-                    <p class="ph-line"><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Iran</p>
-                  </div>
-                </div>
-                <blockquote>“The free second opinion helped us understand alternative targeted therapy options. The treatment in India gave my mother her strength back at 70% lower cost.”</blockquote>
-                <figcaption><strong>Advanced Radiation &amp; Chemotherapy</strong> · From Iran</figcaption>
-              </figure>
-            </div>
-
-            <div class="row-nav" data-slider-nav>
-              <button type="button" class="row-arrow row-prev" aria-label="Previous stories"><svg class="ic" aria-hidden="true"><use href="#i-chevl"/></svg></button>
-              <button type="button" class="row-arrow row-next" aria-label="More stories"><svg class="ic" aria-hidden="true"><use href="#i-chevr"/></svg></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="trust-strip reveal">
-          <span class="trust-strip-label">Trusted by families from</span>
-          <ul class="flags">
-            <li>Bangladesh</li><li>Kuwait</li><li>Iran</li><li>Nigeria</li><li>Oman</li><li>UAE</li>
-            <li>and more</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 9 — PLAN YOUR VISIT (8 steps / 3 phases)
-    ========================================================== -->
-    <section class="section journey" id="journey">
-      <div class="container">
-        <div class="section-head" data-overline="How It Works">
-          <h2>Plan Your Visit to India, Step by Step</h2>
-          <p>From your first message to your follow-up at home, one team guides you through every stage of the journey.</p>
-        </div>
-
-        <div class="journey-phases">
-          <div class="journey-phase reveal">
-            <div class="phase-head">
-              <span class="phase-tag"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Get in Touch</span>
-              <span class="phase-sub">Free opinion · 24/7 support</span>
-            </div>
-            <div class="steps">
-              <div class="step reveal">
-                <span class="step-num">01</span>
-                <div>
-                  <h3>Get in touch</h3>
-                  <p>Send your enquiry through the form, WhatsApp or email. Request a cost estimate, a second opinion or an appointment. A Shifara coordinator contacts you to understand your needs.</p>
-                </div>
-              </div>
-              <div class="step reveal">
-                <span class="step-num">02</span>
-                <div>
-                  <h3>Share your reports</h3>
-                  <p>Send your diagnosis, reports and scans. Our medical team reviews your case before any travel decision.</p>
-                </div>
-              </div>
-              <div class="step reveal">
-                <span class="step-num">03</span>
-                <div>
-                  <h3>Online consultation</h3>
-                  <p>Speak with the treating specialist to discuss options and a tentative plan of care.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="journey-phase reveal">
-            <div class="phase-head">
-              <span class="phase-tag"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg> Plan and Travel</span>
-              <span class="phase-sub">Estimate · Visa · Airport pickup</span>
-            </div>
-            <div class="steps">
-              <div class="step reveal">
-                <span class="step-num">04</span>
-                <div>
-                  <h3>Treatment plan and estimate</h3>
-                  <p>Receive a clear treatment plan with hospital options and a personalised cost estimate.</p>
-                </div>
-              </div>
-              <div class="step reveal">
-                <span class="step-num">05</span>
-                <div>
-                  <h3>Medical visa</h3>
-                  <p>We help with the medical visa process, invitation letters and travel documents.</p>
-                </div>
-              </div>
-              <div class="step reveal">
-                <span class="step-num">06</span>
-                <div>
-                  <h3>Airport pickup and stay</h3>
-                  <p>Our team meets you at the airport and takes you to your hospital or accommodation, arranged for you and your family.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="journey-phase reveal">
-            <div class="phase-head">
-              <span class="phase-tag"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg> Arrive, Recover, Follow Up</span>
-              <span class="phase-sub">Interpreter · Recovery · Aftercare</span>
-            </div>
-            <div class="steps">
-              <div class="step reveal">
-                <span class="step-num">07</span>
-                <div>
-                  <h3>Interpreter support</h3>
-                  <p>Interpreters and translation help you communicate with doctors and staff.</p>
-                </div>
-              </div>
-              <div class="step reveal">
-                <span class="step-num">08</span>
-                <div>
-                  <h3>Recovery and follow-up</h3>
-                  <p>Recovery stays, nurses, follow-up consultations and records support after treatment and after you return home.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="journey-cta reveal">
-          <a class="btn btn-primary" href="#lead-form" data-event="form_intent">Start With a Free Conversation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        </div>
-
-        <!-- Optional family assistance strip -->
-        <div class="family-strip reveal">
-          <h3>Travelling with family?</h3>
-          <ul class="family-list">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-bed"/></svg> Accommodation for family</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg> Local transportation</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg> Translator assistance</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg> Dietary support</li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg> Local sightseeing during extended stays</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 10 — FAQ (7 questions, accordion + FAQ schema)
-    ========================================================== -->
-    <section class="section faqs" id="faqs">
-      <div class="container container-narrow">
-        <div class="section-head" data-overline="Questions & Answers">
-          <h2>Frequently Asked Questions</h2>
-          <p>Frequently asked questions from international patients about medical tourism in India.</p>
-        </div>
-
-        <div class="faq-groups">
-
-          <div class="faq-group reveal">
-            <h3 class="faq-group-title">General medical tourism FAQs</h3>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Why should I consider India for medical treatment?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>India offers a range of medical treatment options across multiple specialities, including cardiac care, oncology, orthopaedics, organ transplantation and fertility treatment. International patients can explore hospitals, specialist consultations and treatment estimates based on their medical requirements.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>How can I find the right hospital for medical treatment in India?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Finding the right hospital depends on your medical condition, treatment requirements, doctor availability and budget. Shifara Health helps international patients explore suitable hospitals, connect with relevant specialists and coordinate medical consultations in India.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>How can international patients consult doctors in India before travelling?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>International patients can share their medical reports, diagnostic results and treatment history for an initial review. Based on doctor availability, Shifara Health helps coordinate online medical consultations and treatment discussions before travel.</p></div>
-            </div>
-          </div>
-
-          <div class="faq-group reveal">
-            <h3 class="faq-group-title">Treatment cost and affordability FAQs</h3>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>What is the cost of medical treatment in India for international patients?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>The cost of medical treatment in India varies depending on the procedure, hospital, specialist, medical condition and length of stay. Patients can request personalised treatment estimates after sharing their medical reports and requirements.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Is medical treatment in India more affordable than in other countries?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Treatment costs in India may be lower than in several other countries, depending on the procedure and hospital. International patients can compare treatment estimates, understand what is included and review available medical care options before making a decision.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Can I get a treatment cost estimate before travelling to India?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Yes. You can share your medical reports, diagnosis and treatment history to request an indicative treatment estimate. The final cost is subject to specialist evaluation, hospital assessment and the treatment plan.</p></div>
-            </div>
-          </div>
-
-          <div class="faq-group reveal">
-            <h3 class="faq-group-title">Medical visa and travel assistance FAQs</h3>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Do international patients need a medical visa to travel to India?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Foreign nationals travelling to India for medical treatment may be eligible for an Indian e-Medical Visa or another applicable visa category, subject to nationality and government requirements. Patients should check the latest eligibility criteria before applying.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Does Shifara Health assist with medical visa applications?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Shifara Health can guide international patients through the medical travel process, including information about medical visa requirements, hospital documentation and travel coordination. Visa approval remains subject to the relevant Indian authorities.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Can Shifara Health help arrange accommodation and airport transfers?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Shifara Health can assist patients in coordinating travel-related requirements, including accommodation guidance, airport transfers and hospital visits, depending on the services available at the selected location.</p></div>
-            </div>
-          </div>
-
-          <div class="faq-group reveal">
-            <h3 class="faq-group-title">Hospital, doctor and treatment coordination FAQs</h3>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>How do I choose the right cancer specialist or oncologist in India?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Choosing an oncologist depends on the type of cancer, stage, recommended treatment and specialist experience. Shifara Health helps patients explore relevant oncology specialists and coordinate consultations based on their medical reports.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Can I get a second medical opinion from an Indian specialist?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Yes. International patients can share their existing diagnosis, investigation reports and treatment recommendations to request a second medical opinion, subject to specialist availability and review.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>How long should I stay in India for medical treatment?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>The required stay depends on the procedure, recovery period, follow-up appointments and individual medical condition. The treating hospital can provide an estimated duration after reviewing the treatment plan.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Can I bring a family member or attendant for medical treatment in India?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Yes. International patients may travel with eligible attendants, subject to applicable visa requirements. The number of attendants and visa category should be confirmed before travel.</p></div>
-            </div>
-          </div>
-
-          <div class="faq-group reveal">
-            <h3 class="faq-group-title">Booking and patient support FAQs</h3>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>How do I start my medical treatment journey with Shifara Health?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>You can begin by submitting your medical reports and treatment requirements through the enquiry form. The team can help coordinate an initial review, connect you with relevant hospitals and specialists, and guide you through the next steps.</p></div>
-            </div>
-            <div class="faq-item">
-              <button class="faq-q" aria-expanded="false"><span>Does Shifara Health provide assistance after treatment?</span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></button>
-              <div class="faq-a" hidden><p>Shifara Health can help coordinate post-treatment follow-ups with the selected hospital and provide guidance regarding medical records, recovery instructions and further consultations, depending on the services arranged.</p></div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================
-         SECTION 11 — FINAL CTA + FULL LEAD FORM
-    ========================================================== -->
-    <section class="section final-cta" id="contact">
-      <div class="container">
-        <div class="contact-wrap">
-          <div class="contact-copy reveal">
-            <h2>Connect to our medical experts now</h2>
-            <p>Share your reports and get a free medical opinion, hospital options and a personalised cost estimate — before you travel.</p>
-
-            <div class="contact-details">
-              <a data-contact="mailLink" href="#" data-event="email_click">
-                <svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>
-                <span data-contact="mailText">mail@shifarahealth.com</span>
-              </a>
-              <a data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">
-                <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-                <span>WhatsApp: <span data-contact="phoneText">+91 99713 16164</span></span>
-              </a>
-              <span>
-                <svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>
-                <span>Venture X, 389P-390, Near IFFCO Metro Station,<br>Sector 29, Gurugram, Haryana - 122022</span>
-              </span>
-              <span>
-                <svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg>
-                <span>Bangladesh: Zahid Ansari (Bengali)<br>Africa: Shrishti (English)</span>
-              </span>
-            </div>
-          </div>
-
-          <div class="contact-form-card reveal">
-            <h3>Request Free Consultation</h3>
-            <p class="form-sub">Tell us about the patient and the treatment needed. Our team will respond with the next steps.</p>
-
-            <!-- Same dual routing as the hero form: VS CRM via fetch plus the
-                 Formester iframe post (see js/script.js). -->
-            <form id="consultForm" data-lead-form data-success="consultSuccess" novalidate=""
-                  action="https://app.formester.com/forms/4RkE3znWs/submissions"
-                  method="POST" enctype="multipart/form-data" accept-charset="UTF-8">
-              <input type="hidden" name="formSource" value="International Patients landing page – final form">
-
-              <div class="form-grid">
-                <div class="field">
-                  <label for="fullName2">Full Name <em>*</em></label>
-                  <input type="text" id="fullName2" name="fullName" required autocomplete="name" placeholder="Patient or attendant name">
-                  <span class="err" data-err="fullName2"></span>
-                </div>
-
-                <div class="field">
-                  <label for="email2">Email <em>*</em></label>
-                  <input type="email" id="email2" name="email" required autocomplete="email" placeholder="you@example.com">
-                  <span class="err" data-err="email2"></span>
-                </div>
-
-                <div class="field">
-                  <label for="phone2">Phone / WhatsApp <em>*</em></label>
-                  <div class="phone-field">
-                    <span class="dial" id="dialCode2">+</span>
-                    <input type="tel" id="phone2" name="phone" required inputmode="numeric" maxlength="15" autocomplete="tel" placeholder="Phone number">
-                  </div>
-                  <span class="err" data-err="phone2"></span>
-                </div>
-
-                <div class="field">
-                  <label for="country2">Country <em>*</em></label>
-                  <select id="country2" name="country" data-country required>
-                    <option value="" disabled selected>Select your country</option>
-                  </select>
-                  <span class="err" data-err="country2"></span>
-                </div>
-
-                <div class="field field--full">
-                  <label for="treatment2">Treatment Needed <em>*</em></label>
-                  <select id="treatment2" name="treatment" required>
-                    <option value="" disabled selected>Select a treatment</option>
-                    <option value="cabg">Coronary Artery Bypass (CABG)</option>
-                    <option value="total-knee-replacement">Total Knee Replacement</option>
-                    <option value="liver-transplant">Liver Transplant</option>
-                    <option value="ivf-cycle">IVF Cycle</option>
-                    <option value="brain-tumour-surgery">Brain Tumour Surgery</option>
-                    <option value="hair-transplant">Hair Transplant</option>
-                    <option value="dental-implants">Dental Implants</option>
-                    <option value="lasik-both-eyes">LASIK (Both Eyes)</option>
-                    <option value="other">Other / Not sure yet</option>
-                  </select>
-                  <span class="err" data-err="treatment2"></span>
-                </div>
-
-                <div class="field field--full">
-                  <label for="message2">Message</label>
-                  <textarea id="message2" name="message" rows="4" placeholder="Tell us about the diagnosis, treatment so far and what help you need"></textarea>
-                </div>
-
-                <div class="field field--full">
-                  <label for="reports">Upload Reports <small>(optional)</small></label>
-                  <input type="file" id="reports" name="reports" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" multiple>
-                  <span class="field-hint">PDF, JPG, PNG or DOC — up to 10 MB per file.</span>
-                  <span class="err" data-err="reports"></span>
-                </div>
-              </div>
-
-              <button type="submit" class="btn btn-primary btn-block" data-event="form_submit">
-                Request Free Consultation
-                <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
-              </button>
-
-              <p class="form-privacy">
-                <svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>
-                Your information is confidential and shared only with relevant doctors and hospitals for medical evaluation and coordination.
-              </p>
-
-              <p class="form-status" hidden>Something went wrong while sending your request. Please try again — or <a data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">WhatsApp us</a> and we will take your details directly.</p>
-            </form>
-
-            <div class="form-success" id="consultSuccess" hidden>
-              <span class="success-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span>
-              <h3>Thank you! Your request is in.</h3>
-              <p>Our international patient team will review your details and reach out shortly with the right guidance for you.</p>
-              <p class="success-note">Need help sooner?</p>
-              <a class="btn btn-whatsapp btn-block" data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">
-                <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp Our Patient Coordinator
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ========================================================
-       FOOTER
-  ========================================================== -->
-  <footer class="site-footer" id="footer">
-    <div class="container">
-      <!-- instant enquiry card -->
-      <div class="footer-cta reveal">
-        <div class="footer-cta-copy">
-          <h2>Looking for guidance on treatment in India?</h2>
-          <p>Free medical opinion on your reports — visa, travel, stay and care handled by one dedicated team.</p>
-        </div>
-        <div class="footer-cta-actions">
-          <a class="btn btn-accent-solid" href="#lead-form" data-event="form_intent">Get My Free Consultation <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-whatsapp" data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">
-            <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg> WhatsApp Coordinator
-          </a>
-        </div>
-      </div>
-
-      <!-- Language-wise SPOC contacts -->
-      <div class="lang-support reveal" aria-label="Language support">
-        <div class="lang-support-head">
-          <span class="lang-support-icon"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span>
-          <div>
-            <h3>Talk to us in your language</h3>
-            <p>Language-wise coordinators for international patients.</p>
-          </div>
-        </div>
-        <ul class="lang-support-list">
-          <li>
-            <span class="lang-region">Bangladesh</span>
-            <span class="lang-person">Zahid Ansari</span>
-            <span class="lang-language">Bengali</span>
-          </li>
-          <li>
-            <span class="lang-region">Africa</span>
-            <span class="lang-person">Shrishti</span>
-            <span class="lang-language">English</span>
-          </li>
-        </ul>
-      </div>
-
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="logo logo--light" href="#top" aria-label="Shifara Health – home">
-            <img class="logo-img" src="assets/images/shifara-logo.png" alt="Shifara Health" width="378" height="240">
-          </a>
-          <p class="footer-tag">Your guide, support and companion through medical travel.</p>
-        </div>
-
-        <div class="footer-col" aria-label="Contact details">
-          <h4>Reach Us</h4>
-          <ul class="footer-contact">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg>
-              <span>Venture X, 389P-390, Near IFFCO Metro Station<br>Sector 29, Gurugram, Haryana - 122022</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-              <a data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click">WhatsApp: <span data-contact="phoneText">+91 99713 16164</span></a></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>
-              <a data-contact="mailLink" href="#" data-event="email_click"><span data-contact="mailText">mail@shifarahealth.com</span></a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-badges" aria-label="Network highlights">
-        <span><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> JCI · NABH · NABL network</span>
-        <span><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg> 60–80% cost savings</span>
-        <span><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg> 160+ e-Medical Visa countries</span>
-        <span><svg class="ic" aria-hidden="true"><use href="#i-headset"/></svg> 24/7 patient support</span>
-      </div>
-
-      <div class="footer-bottom">
-        <p>© <span id="fyear">2026</span> Shifara Health. All rights reserved. Serving patients from Bangladesh, Kuwait, Iran, Nigeria and more.</p>
-      </div>
-
-      <div class="footer-disclaimer">
-        <h5>Disclaimer</h5>
-        <p>Shifara Health is a medical travel and care-coordination company. It does not diagnose or treat patients. Diagnosis, treatment decisions and outcomes are the responsibility of the treating doctors and hospitals. Costs, timelines and treatment options shown are indicative and vary by patient. Hospital accreditation is confirmed per hospital before a plan is finalised. Transplant evaluations and procedures follow applicable medical and legal requirements. Nothing on this page is medical advice.</p>
-      </div>
-    </div>
-  </footer>
-
-<!-- ========================================================
-     MOBILE STICKY CTA BAR + DESKTOP FLOATING WHATSAPP
-========================================================= -->
-<div class="sticky-cta" aria-label="Quick contact">
-  <a data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click" class="sticky-wa">
-    <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span>
-  </a>
-  <a href="#lead-form" data-event="form_intent" class="sticky-plan">
-    <svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><span>Get Free Plan</span>
-  </a>
-</div>
-
-<a class="float-wa" data-contact="waLink" href="#" target="_blank" rel="noopener" data-event="whatsapp_click" aria-label="Chat on WhatsApp">
-  <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-</a>
-
-<script src="js/script.js?v=20261114b"></script>
+    <script src="js/lp.js?v=20261208"></script>
 </body>
+
 </html>

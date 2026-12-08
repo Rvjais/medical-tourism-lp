@@ -21,7 +21,7 @@ cancer-treatment/
 └── README.md                 ← page-specific notes and launch checklist
 international-patient/
 ├── index.html
-└── css/  js/  assets/
+└── css/  js/  assets/  img/
 
 .htaccess                     ← Apache: blocks .git/docs, caching headers
 deploy/nginx.conf             ← equivalent nginx server block
@@ -42,7 +42,8 @@ Then open <http://localhost:8080/>.
 ## Lead routing
 
 Both landing-page forms submit to **two destinations in parallel** (see
-`submitLead` in each page's `js/script.js`):
+`submitLead` in `cancer-treatment/js/script.js` and
+`international-patient/js/lp.js`):
 
 | Destination | How | Config |
 |---|---|---|
